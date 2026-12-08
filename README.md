@@ -2,21 +2,22 @@
 <html lang="he" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>M.R. הכל לבית</title>
     <meta name="description" content="M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע. Услуги по дому от Кирьят-Шмоны до Беэр-Шевы.">
 
     <meta property="og:title" content="M.R. הכל לבית – שיפוצים, אינסטלציה, חשמל והובלות">
     <meta property="og:description" content="שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#007bff"><!-- נתונים מובנים לגוגל -->
+    <meta name="theme-color" content="#007bff">
+
+    <!-- נתונים מובנים לגוגל -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "HomeAndConstructionBusiness",
       "name": "M.R. הכל לבית",
-      "alternateName": "M.R. Всё для дома",
-      "description": "אינסטלציה, חשמל, צבע, חידוש רהיטים, ניקיון, הריסות, שיפוצים, גבס והובלות מקרית שמונה ועד באר שבע",
+      "alternateName": "M.R. Всё для дома","description": "אינסטלציה, חשמל, צבע, חידוש רהיטים, ניקיון, הריסות, שיפוצים, גבס והובלות מקרית שמונה ועד באר שבע",
       "telephone": "+972559423309",
       "areaServed": ["קריית שמונה", "באר שבע", "ישראל"],
       "openingHoursSpecification": [
@@ -32,48 +33,48 @@
     <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://mr-services26-default-rtdb.firebaseio.com" crossorigin>
     <link rel="dns-prefetch" href="https://api.imgbb.com">
-    <link rel="dns-prefetch" href="https://api.cloudinary.com"><style>
-        body {
+    <link rel="dns-prefetch" href="https://api.cloudinary.com">body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: #1d2733;
             color: #333;
             margin: 0;
-            padding: 20px;
+            padding: 16px;
             text-align: center;
             min-height: 100vh;
+            overflow-x: hidden;
         }
         body::before {
             content: ''; position: fixed; inset: 0; z-index: -1;
             background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
                         url('21215792-729b-4a30-ac73-18f9a904b58c.jpg') center / cover no-repeat;
+            transform: translateZ(0);
+            will-change: transform;
         }
+        a, button, select, input, textarea { touch-action: manipulation; }
         .container {
             max-width: 650px;
             margin: 0 auto;
-            background: rgba(255, 255, 255, 0.95);
-            padding: 25px;
+            background: rgba(255, 255, 255, 0.96);
+            padding: 22px;
             border-radius: 12px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-            backdrop-filter: blur(5px);
-        }
-        .topbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 15px; position: relative; }
+            box-sizing: border-box;.topbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 15px; position: relative; flex-wrap: wrap; }
         .lang-switch { display: flex; justify-content: center; gap: 8px; direction: ltr; }
         .auth-wrap { position: relative; }
-        .auth-btn { display: inline-flex; align-items: center; gap: 8px; background: #fff; color: #222; border: 2px solid #007bff; padding: 5px 14px; border-radius: 999px; font-weight: bold; font-size: 14px; cursor: pointer; font-family: inherit; max-width: 190px; }
+        .auth-btn { display: inline-flex; align-items: center; gap: 8px; background: #fff; color: #222; border: 2px solid #007bff; padding: 6px 14px; border-radius: 999px; font-weight: bold; font-size: 14px; cursor: pointer; font-family: inherit; max-width: 190px; }
         .auth-btn .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .auth-btn:hover { background: #f1f7ff; }
         .mini-avatar { width: 24px; height: 24px; border-radius: 50%; background: linear-gradient(135deg, #007bff, #5aa9ff); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; flex: 0 0 auto; }
-        .auth-menu { display: none; position: absolute; top: calc(100% + 8px); inset-inline-start: 0; width: 270px; max-width: 80vw; background: #fff; border: 1px solid #e3e8f0; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); padding: 14px; z-index: 50; text-align: right; }
+        .auth-menu { display: none; position: absolute; top: calc(100% + 8px); inset-inline-start: 0; width: 270px; max-width: 85vw; background: #fff; border: 1px solid #e3e8f0; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); padding: 14px; z-index: 50; text-align: right; }
         html[dir="ltr"] .auth-menu { text-align: left; }
         .auth-menu.open { display: block; }
         .auth-menu h4 { margin: 0 0 6px; font-size: 15px; color: #222; }
         .auth-menu p { margin: 0 0 10px; font-size: 12px; color: #667085; line-height: 1.5; }
         .auth-menu .sso { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; box-sizing: border-box; border-radius: 8px; padding: 10px; margin-bottom: 8px; font-weight: bold; font-size: 14px; cursor: pointer; font-family: inherit; border: 1px solid #d0d5dd; background: #fff; color: #222; }
-        .auth-menu .sso.fb { background: #1877f2; border-color: #1877f2; color: #fff; }
         .auth-menu .sso:hover { filter: brightness(0.96); }
         .auth-menu .lnk { display: block; width: 100%; background: none; border: 0; padding: 8px 4px; text-align: inherit; cursor: pointer; font-family: inherit; font-size: 14px; color: #0056b3; }
         .auth-menu .lnk.out { color: #a12727; }
-        .auth-menu .warn { background: #fff6e5; border: 1px solid #ffe2ab; color: #8a5a00; border-radius: 8px; padding: 8px; font-size: 12px; margin-bottom: 8px; line-height: 1.5; }.reg-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9000; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
+        .auth-menu .warn { background: #fff6e5; border: 1px solid #ffe2ab; color: #8a5a00; border-radius: 8px; padding: 8px; font-size: 12px; margin-bottom: 8px; line-height: 1.5; }.reg-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9000; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
         .reg-modal.open { display: flex; }
         .reg-card { background: #fff; border-radius: 14px; padding: 20px; width: 100%; max-width: 420px; box-sizing: border-box; text-align: right; box-shadow: 0 10px 40px rgba(0,0,0,0.35); max-height: 95vh; overflow-y: auto; }
         html[dir="ltr"] .reg-card { text-align: left; }
@@ -89,53 +90,41 @@
         .del-btn:hover { background: #fde2e2; }
         .u-row { background: #fff; border: 1px solid #d6e4f7; border-radius: 8px; padding: 8px 10px; margin-top: 8px; font-size: 14px; line-height: 1.7; word-break: break-word; }
         .u-row a { color: #0056b3; }
-        .toast { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%) translateY(30px); background: #1f2937; color: #fff; padding: 12px 18px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.3); z-index: 9500; opacity: 0; pointer-events: none; transition: all 0.25s ease; max-width: 92vw; text-align: center; font-size: 14px; line-height: 1.6; }
+        .toast { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%) translateY(30px); background: #1f2937; color: #fff; padding: 12px 18px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.3); z-index: 9500; opacity: 0; pointer-events: none; transition: transform 0.22s ease, opacity 0.22s ease; max-width: 92vw; text-align: center; font-size: 14px; line-height: 1.6; }
         .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
-        .toast a { color: #7dffa8; font-weight: bold; }
-
-        .lang-switch button {
-            border: 2px solid #007bff; background: #fff; color: #007bff; padding: 6px 18px;
+        .toast a { color: #7dffa8; font-weight: bold; }.lang-switch button {
+            border: 2px solid #007bff; background: #fff; color: #007bff; padding: 6px 16px;
             border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 14px;
         }
         .lang-switch button.on { background: #007bff; color: #fff; }
 
-        .top-brand-bar { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 25px; margin-bottom: 30px; }
+        .top-brand-bar { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; margin-bottom: 24px; }
         .business-card-section {
             background: #ffffff; padding: 10px; border-radius: 12px; width: 100%; max-width: 520px;
             box-sizing: border-box; display: flex; justify-content: center; align-items: center;
             box-shadow: 0 6px 20px rgba(0,0,0,0.15);
         }
         .brand-character-img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
-        .brand-logo-img { width: 260px; max-width: 100%; height: 260px; border-radius: 12px; object-fit: cover; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        .brand-logo-img { width: 240px; max-width: 100%; height: 240px; border-radius: 12px; object-fit: cover; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
 
-        h1 { margin: 10px 0 5px 0; color: #222; font-size: 30px; font-weight: bold; }
-        h2 { color: #007bff; margin-top: 25px; }
+        h1 { margin: 10px 0 5px 0; color: #222; font-size: clamp(24px, 6vw, 30px); font-weight: bold; }
+        h2 { color: #007bff; margin-top: 25px; font-size: clamp(20px, 5vw, 24px); }
 
-        .services-grid, .moves-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
-        a.btn, button.btn {
+        .services-grid, .moves-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 20px; }
+        @media (max-width: 420px) {
+            body { padding: 10px; }
+            .container { padding: 15px; }
+            .services-grid, .moves-grid { grid-template-columns: 1fr; }
+        }a.btn, button.btn {
             display: block; background: #007bff; color: white; padding: 12px; text-decoration: none;
-            border-radius: 6px; font-weight: bold; transition: background 0.3s; font-family: inherit;
+            border-radius: 6px; font-weight: bold; transition: background 0.2s; font-family: inherit;
         }
         a.btn:hover, button.btn:hover { background: #0056b3; }
         button:disabled { opacity: 0.6; cursor: not-allowed; }
-
-        .info-box { background: #f4f8ff; border-radius: 8px; padding: 12px 15px; line-height: 1.8; margin-bottom: 20px; }
-        .info-box .row { display: flex; justify-content: space-between; border-bottom: 1px dashed #ccd; padding: 3px 0; }
-        .info-box .row:last-child { border: 0; }
-
-        .emergency-box { border: 2px solid #dc3545; background: #fff5f5; border-radius: 10px; padding: 16px; margin-bottom: 20px; text-align: right; line-height: 1.7; }
-        html[dir="ltr"] .emergency-box { text-align: left; }
-        .emergency-box h3 { margin: 0 0 8px; color: #b01e2c; font-size: 18px; }
-        .emergency-tips { margin: 8px 0 14px; padding-inline-start: 20px; color: #444; }.faq details { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; text-align: right; }
-        html[dir="ltr"] .faq details { text-align: left; }
-        .faq summary { font-weight: bold; cursor: pointer; color: #222; }
-        .faq p, .faq ul { margin: 8px 0 0; color: #555; line-height: 1.7; }
-        .faq ul { padding-inline-start: 20px; }
-
-        .social-links { display: flex; flex-direction: column; align-items: center; gap: 15px; margin: 25px 0; }
-        .social-btns-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.social-links { display: flex; flex-direction: column; align-items: center; gap: 15px; margin: 22px 0; }
+        .social-btns-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; width: 100%; }
         .social-btn {
-            display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 6px;
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 16px; border-radius: 6px;
             color: white; text-decoration: none; font-weight: bold; font-size: 14px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
         }
         .instagram-btn { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
@@ -146,13 +135,23 @@
 
         .signature-container {
             display: flex; align-items: center; justify-content: center; gap: 15px; background: #f9f9f9;
-            padding: 15px 30px; border-radius: 12px; border: 1px solid #e0e0e0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            padding: 15px 24px; border-radius: 12px; border: 1px solid #e0e0e0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);
             width: 100%; max-width: 450px; box-sizing: border-box;
         }
         .signature-label { font-size: 18px; color: #333; font-weight: bold; }
         .signature-inline-img { max-height: 120px; max-width: 60%; width: auto; object-fit: contain; }
+        .info-box { background: #f4f8ff; border-radius: 8px; padding: 12px 15px; line-height: 1.8; margin-bottom: 20px; }
+        .info-box .row { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px dashed #ccd; padding: 4px 0; }
+        .info-box .row:last-child { border: 0; }
 
-        .gallery-section { margin-top: 30px; background: #f4f8ff; border: 2px solid #007bff; padding: 20px; border-radius: 10px; text-align: right; }
+        .emergency-box { border: 2px solid #dc3545; background: #fff5f5; border-radius: 10px; padding: 16px; margin-bottom: 20px; text-align: right; line-height: 1.7; }
+        html[dir="ltr"] .emergency-box { text-align: left; }
+        .emergency-box h3 { margin: 0 0 8px; color: #b01e2c; font-size: 18px; }
+        .emergency-tips { margin: 8px 0 14px; padding-inline-start: 20px; color: #444; }
+        .faq details { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; text-align: right; }
+        html[dir="ltr"] .faq details { text-align: left; }
+        .faq summary { font-weight: bold; cursor: pointer; color: #222; }
+        .faq p, .faq ul { margin: 8px 0 0; color: #555; line-height: 1.7; }.gallery-section { margin-top: 30px; background: #f4f8ff; border: 2px solid #007bff; padding: 18px; border-radius: 10px; text-align: right; }
         html[dir="ltr"] .gallery-section { text-align: left; }
         .gallery-toggle-btn {
             background: #007bff; color: #fff; border: none; padding: 10px 18px; border-radius: 6px;
@@ -175,7 +174,7 @@
         .ba-col { background: #f9fbff; border: 1px solid #e1e8f5; border-radius: 8px; padding: 8px; }
         .ba-badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; margin-bottom: 8px; }
         .ba-badge.before { background: #fde2e2; color: #a12727; }
-        .ba-badge.after { background: #d4f5dd; color: #176b2c; }.reviews-section { margin-top: 30px; background: #fafafa; border: 2px dashed #007bff; padding: 20px; border-radius: 8px; text-align: right; }
+        .ba-badge.after { background: #d4f5dd; color: #176b2c; }.reviews-section { margin-top: 30px; background: #fafafa; border: 2px dashed #007bff; padding: 18px; border-radius: 8px; text-align: right; }
         html[dir="ltr"] .reviews-section, html[dir="ltr"] .form-group, html[dir="ltr"] .review-card, html[dir="ltr"] .filter-container { text-align: left; }
         .form-group { margin-bottom: 15px; text-align: right; }
         html[dir="ltr"] .form-group { text-align: left; }
@@ -186,11 +185,11 @@
 
         /* ===== בחירת דירוג ===== */
         .rating-picker { background: #fff; border: 1px solid #e3e8f0; border-radius: 12px; padding: 12px 14px; }
-        .stars-container { display: flex; justify-content: flex-start; gap: 6px; font-size: 46px; line-height: 1; padding: 2px 0; }
+        .stars-container { display: flex; justify-content: flex-start; gap: 6px; font-size: 44px; line-height: 1; padding: 2px 0; }
         .star {
             position: relative; display: inline-block; color: #dfe4ec; cursor: pointer; user-select: none;
             -webkit-tap-highlight-color: transparent; touch-action: manipulation;
-            transition: transform 0.15s ease; text-shadow: 0 1px 0 rgba(0,0,0,0.04);
+            transition: transform 0.12s ease; text-shadow: 0 1px 0 rgba(0,0,0,0.04);
         }
         .star .fill {
             position: absolute; top: 0; inset-inline-start: 0; width: 0; overflow: hidden; white-space: nowrap;
@@ -200,8 +199,7 @@
         .star:active { transform: scale(1.18); }
         .star-hint { font-size: 12px; color: #8a93a3; margin-top: 4px; }
         .rating-text { margin-top: 8px; font-weight: bold; color: #b36b00; background: #fff6e5; border: 1px solid #ffe2ab; display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; min-height: 18px; }
-
-        /* ===== הצגת כוכבים בתגובות ===== */
+        .faq ul { padding-inline-start: 20px; }/* ===== הצגת כוכבים בתגובות ===== */
         .stars-display { position: relative; display: inline-block; font-size: 17px; letter-spacing: 2px; line-height: 1; color: #dfe4ec; direction: ltr; unicode-bidi: isolate; white-space: nowrap; vertical-align: middle; }
         .stars-display .fill { position: absolute; top: 0; left: 0; overflow: hidden; white-space: nowrap; color: #f5a623; }
         .rating-pill { display: inline-flex; align-items: center; gap: 8px; background: #fff8ea; border: 1px solid #ffe2ab; padding: 4px 10px; border-radius: 999px; }
@@ -220,7 +218,9 @@
         .rs-track { flex: 1; height: 8px; background: #edf0f5; border-radius: 99px; overflow: hidden; }
         .rs-track i { display: block; height: 100%; background: linear-gradient(90deg, #f7b733, #f5a623); border-radius: 99px; }
         .rs-row .n { width: 24px; text-align: left; }
-        @media (max-width: 420px) { .rating-summary { flex-direction: column; } .rs-bars { width: 100%; } }/* ===== כרטיס תגובה ===== */
+        @media (max-width: 420px) { .rating-summary { flex-direction: column; } .rs-bars { width: 100%; } }
+        }
+    <style>/* ===== כרטיס תגובה ===== */
         .review-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
         .avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #007bff, #5aa9ff); color: #fff; font-weight: bold; font-size: 18px; display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
         .review-meta { flex: 1; min-width: 120px; }
@@ -238,7 +238,7 @@
         .b144-btn { background: #d32f2f; }
 
         .reviews-list { margin-top: 20px; border-top: 1px solid #ddd; padding-top: 15px; }
-        .review-card { background: #fff; border: 1px solid #e1e1e1; padding: 12px 15px; border-radius: 6px; margin-bottom: 12px; text-align: right; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .review-card { background: #fff; border: 1px solid #e1e1e1; padding: 12px 15px; border-radius: 6px; margin-bottom: 12px; text-align: right; box-shadow: 0 2px 5px rgba(0,0,0,0.05); content-visibility: auto; contain-intrinsic-size: auto 180px; }
         html[dir="ltr"] .review-card { text-align: left; }
         .review-header { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-weight: bold; font-size: 14px; color: #444; margin-bottom: 5px; }
         .review-images-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); gap: 8px; margin-top: 10px; }
@@ -250,10 +250,7 @@
         .lightbox img { max-width: 95%; max-height: 90vh; border-radius: 8px; box-shadow: 0 4px 25px rgba(0,0,0,0.5); }
 
         footer { margin-top: 30px; font-size: 13px; color: #777; border-top: 1px solid #eee; padding-top: 15px; }
-    </style>
-</head><body>
-
-<div class="container">
+    </style><div class="container">
 
     <div class="topbar">
         <div class="auth-wrap">
@@ -268,9 +265,9 @@
 
     <div class="top-brand-bar">
         <div class="business-card-section">
-            <img src="1793908727293.jpg" alt="M.R כרטיס ביקור" class="brand-character-img">
+            <img src="1793908727293.jpg" alt="M.R כרטיס ביקור" class="brand-character-img" decoding="async" fetchpriority="high">
         </div>
-        <img src="1793908641410.jpg" alt="M.R לוגו" class="brand-logo-img">
+        <img src="1793908641410.jpg" alt="M.R לוגו" class="brand-logo-img" decoding="async">
     </div>
 
     <h1>M.R. הכל לבית</h1>
@@ -285,11 +282,10 @@
         </div>
         <div class="signature-container">
             <span class="signature-label" data-ru="Подпись компании:">חתימת העסק:</span>
-            <img src="IMG_20261021_205959.jpg" alt="חתימה" class="signature-inline-img">
+            <img src="IMG_20261021_205959.jpg" alt="חתימה" class="signature-inline-img" loading="lazy" decoding="async">
         </div>
     </div>
-
-    <h2 data-ru="Выберите услугу">בחרו שירות</h2>
+</head><h2 data-ru="Выберите услугу">בחרו שירות</h2>
     <div class="services-grid">
         <a class="btn" data-ru="🚰 Сантехника" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בעבודת%20אינסטלציה.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🚰 אינסטלציה</a>
         <a class="btn" data-ru="⚡ Электрика" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בעבודות%20חשמל.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">⚡ חשמל</a>
@@ -299,15 +295,15 @@
         <a class="btn" data-ru="🧱 Демонтаж" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בהריסות.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🧱 הריסות</a>
         <a class="btn" data-ru="📐 Ремонт" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בשיפוצים.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">📐 שיפוצים</a>
         <a class="btn" data-ru="🪚 Гипсокартон" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בעבודות%20גבס.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🪚 עבודות גבס</a>
-    </div><h2 data-ru="🚚 Перевозки">🚚 הובלות</h2>
+    </div>
+
+    <h2 data-ru="🚚 Перевозки">🚚 הובלות</h2>
     <div class="moves-grid">
         <a class="btn" data-ru="🚛 Большие перевозки" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בהובלות%20גדולות.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🚛 הובלות גדולות</a>
         <a class="btn" data-ru="📦 Малые перевозки" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בהובלות%20קטנות.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">📦 הובלות קטנות</a>
         <a class="btn" data-ru="🛋️ Перевозка одного предмета мебели" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בהובלת%20רהיט%20אחד.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🛋️ הובלת רהיט אחד</a>
         <a class="btn" data-ru="🏢 Перевозки офисов" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בהובלות%20משרדים.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🏢 הובלות משרדים</a>
-    </div>
-
-    <h2 data-ru="📍 Район работы">📍 אזור פעילות</h2>
+    </div><h2 data-ru="📍 Район работы">📍 אזור פעילות</h2>
     <div class="info-box" data-ru="Работаем <b>от Кирьят-Шмоны до Беэр-Шевы</b>">אנחנו פעילים <b>מקרית שמונה ועד באר שבע</b></div>
 
     <h2 data-ru="🕒 Часы работы">🕒 שעות פעילות</h2>
@@ -391,10 +387,7 @@
                         <option value="הובלות קטנות" data-ru="Малые перевозки">הובלות קטנות</option>
                         <option value="הובלת רהיט אחד" data-ru="Перевозка одного предмета мебели">הובלת רהיט אחד</option>
                         <option value="הובלות משרדים" data-ru="Перевозки офисов">הובלות משרדים</option>
-                    </select>
-                </div>
-
-                <div class="form-group">
+                    </select><div class="form-group">
                     <label for="galleryTitle" data-ru="Краткое описание работы:">תיאור קצר של העבודה:</label>
                     <input type="text" id="galleryTitle" required maxlength="120" placeholder="למשל: שיפוץ חדר אמבטיה / צביעת דירה בכרמיאל" data-ru-ph="Например: Ремонт ванной / Покраска квартиры">
                 </div>
@@ -476,9 +469,7 @@
                     <div class="rating-text" id="ratingText"></div>
                 </div>
                 <input type="hidden" id="reviewRating" value="5">
-            </div>
-
-            <div class="form-group">
+            </div><div class="form-group">
                 <label for="reviewText" data-ru="Ваш отзыв:">התגובה שלך:</label>
                 <textarea id="reviewText" rows="3" required maxlength="1000" placeholder="כתוב כאן את חוות דעתך..." data-ru-ph="Напишите здесь свой отзыв..."></textarea>
             </div>
@@ -524,7 +515,7 @@
     </div>
 
     <footer>Matan Richter © M.R. הכל לבית</footer>
-</div><!-- חלון השלמת הרשמה (נפתח אוטומטית אחרי כניסה עם Google / Facebook) -->
+</div><!-- חלון השלמת הרשמה (נפתח אוטומטית אחרי כניסה עם Google) -->
 <div class="reg-modal" id="regModal" role="dialog" aria-modal="true" aria-labelledby="regTitle">
     <div class="reg-card">
         <h3 id="regTitle"></h3>
@@ -562,8 +553,8 @@
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-analytics-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script><script>
-    /* ================= הגדרות ================= */
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script>/* ================= הגדרות ================= */
     const IMGBB_API_KEY = "7b4b0bd1f4a6019c1bb0172dd143e46d";
     const CLOUDINARY_CLOUD_NAME = "ve1iculn";
     const CLOUDINARY_UPLOAD_PRESET = "l5javtcs";
@@ -623,7 +614,10 @@
     const emergencyWaBtn = $('emergencyWaBtn');
     const statsBtn = $('statsBtn');
     const backupBtn = $('backupBtn');
-    const statsPanel = $('statsPanel');const M = {
+    const statsPanel = $('statsPanel');
+                </div>
+<body>
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }const M = {
         he: {
             labels: ['', 'גרוע', 'לא טוב', 'סביר', 'טוב', 'מעולה'],
             rating: v => `${M.he.labels[Math.ceil(v)]} · ${v} מתוך 5`,
@@ -646,9 +640,9 @@
             galErr: 'שגיאה בהעלאת העבודה לגלריה. אנא נסה שוב.',
             dbErr: 'לא ניתן לטעון נתונים כרגע. נסו לרענן את הדף.',
             login: 'כניסה', logout: 'התנתקות', hello: n => `שלום, ${n}`,
-            menuTitle: 'כניסה להרשמה מהירה', menuSub: 'אפשר להירשם בקליק, ואפשר גם להמשיך להשתמש באתר בלי להירשם.',
-            withGoogle: 'המשך עם Google', withFacebook: 'המשך עם Facebook', editDetails: 'עריכת הפרטים שלי',
-            inApp: 'אתם גולשים מתוך אפליקציה (אינסטגרם / טיקטוק / פייסבוק). כניסה עם Google לא תעבוד שם. פתחו את האתר בדפדפן הרגיל (Chrome / Safari) או היכנסו עם Facebook.',
+            menuTitle: 'כניסה מהירה עם גוגל', menuSub: 'אפשר להיכנס עם Google בקליק, ואפשר גם להמשיך להשתמש באתר בלי להירשם.',
+            withGoogle: 'המשך עם Google', editDetails: 'עריכת הפרטים שלי',
+            inApp: 'אתם גולשים מתוך אפליקציה (אינסטגרם / טיקטוק / פייסבוק). כניסה עם Google עלולה לא לעבוד שם — מומלץ לפתוח את האתר בדפדפן הרגיל (Chrome / Safari).',
             regTitleNew: 'עוד רגע אתם רשומים 🎉', regTitleEdit: 'עריכת הפרטים שלי',
             regSubNew: 'נשארו רק כמה פרטים כדי שנוכל לחזור אליכם:', regSubEdit: 'עדכנו את הפרטים ושמרו.',
             regSave: 'שמור והירשם ✅', regSaveEdit: 'שמור שינויים', regSaving: 'שומר... ⏳',
@@ -690,9 +684,9 @@
             galErr: 'Ошибка сохранения в галерею. Попробуйте ещё раз.',
             dbErr: 'Не удалось загрузить данные. Обновите страницу.',
             login: 'Войти', logout: 'Выйти', hello: n => `Здравствуйте, ${n}`,
-            menuTitle: 'Быстрая регистрация', menuSub: 'Можно зарегистрироваться в один клик или пользоваться сайтом без регистрации.',
-            withGoogle: 'Продолжить с Google', withFacebook: 'Продолжить с Facebook', editDetails: 'Изменить мои данные',
-            inApp: 'Вы открыли сайт внутри приложения (Instagram / TikTok / Facebook). Вход через Google там не работает. Откройте сайт в обычном браузере (Chrome / Safari) или войдите через Facebook.',
+            menuTitle: 'Быстрый вход через Google', menuSub: 'Можно войти через Google в один клик или пользоваться сайтом без регистрации.',
+            withGoogle: 'Продолжить с Google', editDetails: 'Изменить мои данные',
+            inApp: 'Вы открыли сайт внутри приложения (Instagram / TikTok / Facebook). Вход через Google там может не работать — откройте сайт в обычном браузере (Chrome / Safari).',
             regTitleNew: 'Почти готово 🎉', regTitleEdit: 'Мои данные',
             regSubNew: 'Осталось указать несколько данных, чтобы мы могли с вами связаться:', regSubEdit: 'Обновите данные и сохраните.',
             regSave: 'Сохранить и зарегистрироваться ✅', regSaveEdit: 'Сохранить изменения', regSaving: 'Сохранение... ⏳',
@@ -710,9 +704,7 @@
             statTotal: 'Всего посещений', statUnique: 'Уникальные посетители (устройства)', statToday: 'Посещений сегодня', statWeek: 'Посещений за 7 дней',
             statsErr: 'Не удалось прочитать статистику (проверьте правила Firebase).',
             backupDone: 'Резервная копия скачана.',
-            backupErr: 'Ошибка создания резервной копии.'
-        }
-    };/* ================= כלים, סטטיסטיקה, גלריה ותגובות ================= */
+            backupErr: 'Ошибка создания резервной копии.'/* ================= כלים, שפה, דירוג והעלאת תמונות ================= */
     function escapeHTML(str) {
         if (str === undefined || str === null) return '';
         return String(str).replace(/[&<>'"]/g,
@@ -844,7 +836,7 @@
         for (const f of files) { const r = await uploadImage(f); urls.push(r.url); backups.push(r.backup || ''); }
         return { urls, backups, hasBackup: backups.some(Boolean) };
     }
-
+ /* ================= סטטיסטיקה, גיבוי וניהול ================= */
     function incr(ref) { return ref.transaction(v => (v || 0) + 1); }
     function trackVisit() {
         if (!database) return;
@@ -929,20 +921,22 @@
             document.body.appendChild(a); a.click(); a.remove();
             setTimeout(() => URL.revokeObjectURL(a.href), 2000);
             alert(M[lang].backupDone);
-        } catch (e) { console.error(e); alert(M[lang].backupErr); }
-    });function renderGallery() {
+        } catch (e) { console.error(e); alert(M[lang].backupErr)/* ================= גלריית לפני ואחרי וחוות דעת ================= */
+    function renderGallery() {
         galleryList.innerHTML = '';
         const selectedFilter = filterGalleryCategory.value;
         const filtered = selectedFilter === 'all' ? allGallery : allGallery.filter(item => item && item.category === selectedFilter);
         if (filtered.length === 0) { galleryList.innerHTML = `<p style="color: #777; text-align: center; padding: 10px;">${M[lang].galEmpty}</p>`; return; }
+        const frag = document.createDocumentFragment();
         filtered.slice(0, galleryShown).forEach(item => {
             if (!item) return;
             const card = document.createElement('div'); card.className = 'review-card';
             card.innerHTML = `<div class="review-header"><span>🛠️ ${escapeHTML(item.title)} <span style="color: #007bff; font-weight: normal;">(${escapeHTML(catLabel(item.category))})</span></span><span style="font-size: 11px; color: #888; font-weight: normal;">📅 ${escapeHTML(item.date || '')}</span></div><div class="before-after-columns"><div class="ba-col"><span class="ba-badge before">${M[lang].before}</span><div data-slot="before"></div></div><div class="ba-col"><span class="ba-badge after">${M[lang].after}</span><div data-slot="after"></div></div></div>`;
             card.querySelector('[data-slot="before"]').appendChild(buildImgGrid(item.beforeUrls, item.beforeBackup, M[lang].before));
             card.querySelector('[data-slot="after"]').appendChild(buildImgGrid(item.afterUrls, item.afterBackup, M[lang].after));
-            addDeleteBtn(card, 'gallery', item._k); galleryList.appendChild(card);
+            addDeleteBtn(card, 'gallery', item._k); frag.appendChild(card);
         });
+        galleryList.appendChild(frag);
         if (filtered.length > galleryShown) {
             const more = document.createElement('button'); more.type = 'button'; more.className = 'more-btn'; more.textContent = M[lang].more;
             more.addEventListener('click', () => { galleryShown += 6; renderGallery(); }); galleryList.appendChild(more);
@@ -1033,8 +1027,7 @@
         }
     });
     emergencyTypeEl.addEventListener('change', updateEmergencyLink);
-    emergencyCityEl.addEventListener('input', updateEmergencyLink);
-
+    eme/* ================= התחברות עם Google והרשמת לקוחות ================= */
     const authBtn = $('authBtn'), authMenu = $('authMenu'), regModal = $('regModal'), regForm = $('regForm');
     const regName = $('regName'), regEmail = $('regEmail'), regPhone = $('regPhone'), regAddress = $('regAddress');
     const regSubmit = $('regSubmit'), regSkip = $('regSkip'), toastEl = $('toast');
@@ -1043,7 +1036,7 @@
 
     function toast(html, ms) { toastEl.innerHTML = html; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), ms || 4000); }
     function displayName() { const raw = (currentProfile && currentProfile.name) || (currentUser && (currentUser.displayName || (currentUser.email || '').split('@')[0])) || ''; return String(raw).trim().split(/\s+/)[0] || ''; }
-    function providerLabel(u) { const id = u && u.providerData && u.providerData[0] && u.providerData[0].providerId; return id === 'facebook.com' ? 'Facebook' : (id === 'google.com' ? 'Google' : (id || '')); }
+    function providerLabel(u) { const id = u && u.providerData && u.providerData[0] && u.providerData[0].providerId; return id === 'google.com' ? 'Google' : (id || 'Google'); }
     function renderAuthUI() {
         const m = M[lang];
         if (currentUser) {
@@ -1054,9 +1047,8 @@
             $('menuOut').addEventListener('click', doSignOut);
         } else {
             authBtn.innerHTML = `<span class="mini-avatar">👤</span><span class="nm">${m.login}</span>`;
-            authMenu.innerHTML = `<h4>${m.menuTitle}</h4><p>${m.menuSub}</p>${IN_APP ? `<div class="warn">${m.inApp}</div>` : ''}<button type="button" class="sso" id="ssoGoogle">🟢 ${m.withGoogle}</button><button type="button" class="sso fb" id="ssoFb">📘 ${m.withFacebook}</button>`;
-            $('ssoGoogle').addEventListener('click', () => signIn('google'));
-            $('ssoFb').addEventListener('click', () => signIn('facebook'));
+            authMenu.innerHTML = `<h4>${m.menuTitle}</h4><p>${m.menuSub}</p>${IN_APP ? `<div class="warn">${m.inApp}</div>` : ''}<button type="button" class="sso" id="ssoGoogle">🟢 ${m.withGoogle}</button>`;
+            $('ssoGoogle').addEventListener('click', signInGoogle);
         }
         $('regTitle').textContent = regIsEdit ? m.regTitleEdit : m.regTitleNew;
         $('regSub').textContent = regIsEdit ? m.regSubEdit : m.regSubNew;
@@ -1066,11 +1058,10 @@
     authMenu.addEventListener('click', e => e.stopPropagation());
     document.addEventListener('click', () => authMenu.classList.remove('open'));
 
-    async function signIn(kind) {
+    async function signInGoogle() {
         authMenu.classList.remove('open');
         if (!auth) { alert(M[lang].authUnavailable); return; }
-        const provider = kind === 'facebook' ? new firebase.auth.FacebookAuthProvider() : new firebase.auth.GoogleAuthProvider();
-        if (kind === 'facebook') provider.addScope('email');
+        const provider = new firebase.auth.GoogleAuthProvider();
         try { await auth.signInWithPopup(provider); }
         catch (err) {
             const code = err && err.code;
@@ -1159,4 +1150,6 @@
     paintStars(5); setLang(savedLang); applyAdminUI(); trackVisit();
 </script>
 </body>
-</html>
+</html>rgencyCityEl.addEventListener('input', updateEmergencyLink);; }
+    });       }
+    };
