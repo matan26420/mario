@@ -1,13 +1,15 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl"><head>
+<html lang="he" dir="rtl">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>M.R. הכל לבית</title><meta name="description" content="M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע. Услуги по дому от Кирьят-Шмоны до Беэр-Шевы.">
-
+    <title>M.R. הכל לבית</title>
+    <meta name="description" content="M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע. Услуги по дому от Кирьят-Шмоны до Беэр-Шевы.">
     <meta property="og:title" content="M.R. הכל לבית – שיפוצים, אינסטלציה, חשמל והובלות">
     <meta property="og:description" content="שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#007bff">
+
     <!-- נתונים מובנים לגוגל -->
     <script type="application/ld+json">
     {
@@ -231,6 +233,7 @@
         .review-date { font-size: 11px; color: #8a93a3; margin-top: 10px; }
         .more-btn { display: block; margin: 8px auto 0; background: #fff; color: #007bff; border: 2px solid #007bff; border-radius: 999px; padding: 8px 22px; font-weight: bold; cursor: pointer; font-family: inherit; font-size: 14px; }
         .more-btn:hover { background: #007bff; color: #fff; }
+
         .other-reviews { background: #f4f8ff; border-radius: 8px; padding: 14px; margin-top: 20px; text-align: center; }
         .other-reviews p { margin: 0 0 10px; font-weight: bold; color: #444; }
         .other-reviews .social-btns-row { gap: 10px; }
@@ -288,6 +291,7 @@
             <img src="IMG_20261021_205959.jpg" alt="חתימה" class="signature-inline-img" loading="lazy" decoding="async">
         </div>
     </div>
+
     <h2 data-ru="Выберите услугу">בחרו שירות</h2>
     <div class="services-grid">
         <a class="btn" data-ru="🚰 Сантехника" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בעבודת%20אינסטלציה.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🚰 אינסטלציה</a>
@@ -353,17 +357,12 @@
     <div class="gallery-section">
         <h2 style="margin-top: 0;" data-ru="📸 Галерея работ: До и После">📸 גלריית עבודות: לפני ואחרי</h2>
 
-        <button type="button" class="gallery-toggle-btn" id="toggleGalleryUploadBtn" data-ru="➕ Добавить фото работы (До / После)">
+        <button type="button" class="gallery-toggle-btn" id="toggleGalleryUploadBtn" style="display:none;" data-ru="➕ Добавить фото работы (До / После)">
             ➕ הוסף תמונות עבודה (לפני / אחרי)
         </button>
 
         <div class="gallery-upload-box" id="galleryUploadBox">
-            <h3 style="margin-top: 0; color: #007bff;" data-ru="Панель администратора:">פאנל ניהול (לבעל העסק בלבד):</h3>
-
-            <div class="form-group" id="pinGroup">
-                <label for="galleryPin" data-ru="Пароль администратора:">קוד מנהל:</label>
-                <input type="password" id="galleryPin" autocomplete="off" placeholder="הכנס קוד מנהל" data-ru-ph="Введите пароль">
-            </div>
+            <h3 style="margin-top: 0; color: #007bff;" data-ru="Панель администратора:">פאנל ניהול (למנהל הראשי בלבד):</h3>
 
             <div class="admin-tools">
                 <button type="button" class="btn" id="statsBtn" data-ru="📊 Статистика посещений">📊 סטטיסטיקת כניסות</button>
@@ -372,6 +371,7 @@
             </div>
             <div class="stats-panel" id="statsPanel"></div>
             <div class="stats-panel" id="usersPanel"></div>
+
             <h3 style="color: #007bff;" data-ru="Загрузить новую работу в галерею:">העלאת עבודה חדשה לגלריה:</h3>
             <form id="galleryForm">
                 <div class="form-group">
@@ -392,7 +392,6 @@
                         <option value="הובלות משרדים" data-ru="Перевозки офисов">הובלות משרדים</option>
                     </select>
                 </div>
-
                 <div class="form-group">
                     <label for="galleryTitle" data-ru="Краткое описание работы:">תיאור קצר של העבודה:</label>
                     <input type="text" id="galleryTitle" required maxlength="120" placeholder="למשל: שיפוץ חדר אמבטיה / צביעת דירה בכרמיאל" data-ru-ph="Например: Ремонт ванной / Покраска квартиры">
@@ -411,6 +410,7 @@
                 <button type="submit" class="btn" id="gallerySubmitBtn" style="width: 100%; border: none; cursor: pointer; font-size: 16px;">פרסם עבודה בגלריה (לפני ואחרי) 📸</button>
             </form>
         </div>
+
         <div class="filter-container" style="text-align: right; margin-bottom: 15px;">
             <label for="filterGalleryCategory" style="font-weight: bold; margin-left: 10px;" data-ru="Фильтр галереи по категории:">סנן גלריה לפי קטגוריה:</label>
             <select id="filterGalleryCategory" style="width: 200px; max-width: 100%; padding: 5px;">
@@ -567,10 +567,10 @@
     const CLOUDINARY_CLOUD_NAME = "ve1iculn";
     const CLOUDINARY_UPLOAD_PRESET = "l5javtcs";
 
-    // כתובות המייל של המנהל וקוד המנהל האישי שלך
-    const ADMIN_EMAILS = ["matan26420@gmail.com", "dooovdevan50@gmail.com"];
-    const ADMIN_PINS = ["MR26420", "M.R26420"];
+    // כתובת המייל הראשית של המנהל בלבד
+    const ADMIN_EMAILS = ["matan26420@gmail.com"];
     const WA_NUMBER = "972559423309";
+
     const firebaseConfig = {
         apiKey: "AIzaSyAieBn464qAvryWZNCGYqVay80uL4ZyeO4",
         authDomain: "mr-services26.firebaseapp.com",
@@ -581,7 +581,6 @@
         appId: "1:714546209261:web:0f552aa41b3d7cf78fc7e4",
         measurementId: "G-TWH4JPSX6N"
     };
-
     let database = null, reviewsRef = null, galleryRef = null, usersRef = null, auth = null;
     let firebaseReady = false;
 
@@ -602,6 +601,7 @@
             console.error('Firebase init failed', e);
         }
     }
+
     let allReviews = [];
     let allGallery = [];
     let lang = 'he';
@@ -647,7 +647,7 @@
             galSending: 'מעלה תמונות לגלריה... ⏳',
             galLoading: 'טוען עבודות מהגלריה...',
             galEmpty: 'אין עדיין עבודות להצגה בקטגוריה זו.',
-            galBadPin: 'קוד מנהל שגוי. רק בעל העסק יכול להשתמש בפאנל זה.',
+            galBadPin: 'אין הרשאת מנהל. פעולה זו זמינה רק למייל הראשי של המנהל.',
             galNeedImgs: 'אנא בחר לפחות תמונה אחת של "לפני" ותמונה אחת של "אחרי".',
             galErr: 'שגיאה בהעלאת העבודה לגלריה. אנא נסה שוב.',
             dbErr: 'לא ניתן לטעון נתונים כרגע. נסו לרענן את הדף.',
@@ -665,7 +665,7 @@
             toastSend: 'לחצו כאן לשליחת הודעת ההרשמה בוואטסאפ',
             adminBadge: '👑 מנהל', del: 'מחק', delConfirm: 'למחוק את הפריט הזה? אי אפשר לבטל.', delErr: 'המחיקה נכשלה (בדקו הרשאות ב-Firebase).',
             usersTitle: 'נרשמים באתר', usersEmpty: 'אין עדיין נרשמים.', usersErr: 'לא ניתן לקרוא את רשימת הנרשמים. ודאו שנכנסתם עם Gmail של מנהל ושחוקי Firebase מעודכנים.',
-            permDenied: 'אין הרשאה לשמור. היכנסו עם ה-Gmail של המנהל (כפתור "כניסה" למעלה) ונסו שוב.',
+            permDenied: 'אין הרשאה לשמור. היכנסו עם ה-Gmail הראשי של המנהל (כפתור "כניסה" למעלה) ונסו שוב.',
             before: 'לפני העבודה',
             after: 'אחרי העבודה',
             statsTitle: 'סטטיסטיקת כניסות',
@@ -691,7 +691,7 @@
             galSending: 'Загрузка фото в галерею... ⏳',
             galLoading: 'Загрузка галереи...',
             galEmpty: 'В этой категории пока нет работ.',
-            galBadPin: 'Неверный пароль администратора.',
+            galBadPin: 'Нет прав администратора. Доступно только главному аккаунту администратора.',
             galNeedImgs: 'Выберите хотя бы одно фото «До» и одно фото «После».',
             galErr: 'Ошибка сохранения в галерею. Попробуйте ещё раз.',
             dbErr: 'Не удалось загрузить данные. Обновите страницу.',
@@ -709,7 +709,7 @@
             toastSend: 'Нажмите здесь, чтобы отправить сообщение о регистрации в WhatsApp',
             adminBadge: '👑 Администратор', del: 'Удалить', delConfirm: 'Удалить этот элемент? Отменить нельзя.', delErr: 'Не удалось удалить (проверьте права в Firebase).',
             usersTitle: 'Зарегистрированные', usersEmpty: 'Пока нет зарегистрированных.', usersErr: 'Не удалось прочитать список. Войдите через Gmail администратора и проверьте правила Firebase.',
-            permDenied: 'Нет прав для сохранения. Войдите через Gmail администратора (кнопка «Войти» вверху) и повторите.',
+            permDenied: 'Нет прав для сохранения. Войдите через главный Gmail администратора (кнопка «Войти» вверху) и повторите.',
             before: 'ДО работы',
             after: 'ПОСЛЕ работы',
             statsTitle: 'Статистика посещений',
@@ -730,7 +730,10 @@
     function closeLightbox() { $('lightbox').classList.remove('open'); $('lightboxImg').src = ''; }
     $('lightbox').addEventListener('click', closeLightbox);
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
-    toggleGalleryUploadBtn.addEventListener('click', () => galleryUploadBox.classList.toggle('open'));
+    toggleGalleryUploadBtn.addEventListener('click', () => {
+        if (!isAdmin()) return;
+        galleryUploadBox.classList.toggle('open');
+    });
 
     function makeImg(url, backupUrl, alt) {
         const img = document.createElement('img');
@@ -776,7 +779,7 @@
         if (!submitBtn.disabled) submitBtn.innerHTML = M[l].send;
         if (!gallerySubmitBtn.disabled) gallerySubmitBtn.innerHTML = M[l].galSend;
         updateEmergencyLink(); renderAuthUI(); renderGallery(); renderReviews();
-        if (statsPanel.classList.contains('open') && lastStats) renderStats(lastStats);
+        if (isAdmin() && statsPanel.classList.contains('open') && lastStats) renderStats(lastStats);
     }
     function catLabel(cat) {
         if (lang !== 'ru') return cat;
@@ -871,18 +874,28 @@
     function isAdmin() {
         return !!(currentUser && currentUser.email && currentUser.emailVerified && ADMIN_EMAILS.includes(String(currentUser.email).toLowerCase()));
     }
-    function pinOk() {
-        if (isAdmin() || ADMIN_PINS.includes($('galleryPin').value.trim())) return true;
-        alert(M[lang].galBadPin); return false;
+    function adminOk() {
+        if (isAdmin()) return true;
+        alert(M[lang].galBadPin);
+        return false;
     }
     function applyAdminUI() {
         const a = isAdmin();
-        $('pinGroup').style.display = a ? 'none' : '';
+        toggleGalleryUploadBtn.style.display = a ? '' : 'none';
+        if (!a) galleryUploadBox.classList.remove('open');
+        galleryUploadBox.style.display = (a && galleryUploadBox.classList.contains('open')) ? 'block' : 'none';
+        statsBtn.style.display = a ? '' : 'none';
+        backupBtn.style.display = a ? '' : 'none';
         $('usersBtn').style.display = a ? '' : 'none';
-        if (!a) $('usersPanel').classList.remove('open');
+        if (!a) {
+            statsPanel.classList.remove('open');
+            statsPanel.innerHTML = '';
+            $('usersPanel').classList.remove('open');
+            $('usersPanel').innerHTML = '';
+        }
     }
     async function deleteItem(node, key) {
-        if (!isAdmin() || !key || !confirm(M[lang].delConfirm)) return;
+        if (!adminOk() || !key || !confirm(M[lang].delConfirm)) return;
         try { await database.ref(node + '/' + key).remove(); } catch (e) { console.error(e); alert(M[lang].delErr); }
     }
     function addDeleteBtn(card, node, key) {
@@ -893,9 +906,8 @@
         card.appendChild(b);
     }
     function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
-
     statsBtn.addEventListener('click', async () => {
-        if (!pinOk()) return;
+        if (!adminOk()) return;
         try {
             const snap = await database.ref('stats').once('value'), v = snap.val() || {}, daily = v.daily || {}, today = ymd(new Date());
             let week = 0;
@@ -906,7 +918,7 @@
     });
 
     $('usersBtn').addEventListener('click', async () => {
-        if (!isAdmin()) return;
+        if (!adminOk()) return;
         const panel = $('usersPanel');
         try {
             const snap = await database.ref('users').once('value'), v = snap.val() || {};
@@ -922,11 +934,11 @@
     });
 
     backupBtn.addEventListener('click', async () => {
-        if (!pinOk()) return;
+        if (!adminOk()) return;
         try {
             const [r, g, s, u] = await Promise.all([
                 database.ref('reviews').once('value'), database.ref('gallery').once('value'), database.ref('stats').once('value'),
-                isAdmin() ? database.ref('users').once('value').catch(() => null) : Promise.resolve(null)
+                database.ref('users').once('value').catch(() => null)
             ]);
             const backup = { createdAt: new Date().toISOString(), reviews: r.val() || {}, gallery: g.val() || {}, stats: s.val() || {} };
             if (u) backup.users = u.val() || {};
@@ -937,7 +949,7 @@
             alert(M[lang].backupDone);
         } catch (e) { console.error(e); alert(M[lang].backupErr); }
     });
-  function renderGallery() {
+    function renderGallery() {
         galleryList.innerHTML = '';
         const selectedFilter = filterGalleryCategory.value;
         const filtered = selectedFilter === 'all' ? allGallery : allGallery.filter(item => item && item.category === selectedFilter);
@@ -961,7 +973,7 @@
     galleryList.innerHTML = `<p style="color: #777; text-align: center; padding: 10px;">${M[lang].galLoading}</p>`;
 
     galleryForm.addEventListener('submit', async function(e) {
-        e.preventDefault(); if (!pinOk()) return;
+        e.preventDefault(); if (!adminOk()) return;
         const category = $('galleryCategory').value, title = $('galleryTitle').value.trim();
         const beforeFiles = Array.from($('beforeImages').files || []), afterFiles = Array.from($('afterImages').files || []);
         if (!category || !title) { alert(M[lang].fill); return; }
@@ -973,7 +985,7 @@
             const entry = { category, title, beforeUrls: before.urls, afterUrls: after.urls, date: new Date().toLocaleDateString(lang === 'ru' ? 'ru-RU' : 'he-IL'), createdAt: Date.now() };
             if (before.hasBackup) entry.beforeBackup = before.backups;
             if (after.hasBackup) entry.afterBackup = after.backups;
-            await galleryRef.push(entry); galleryForm.reset(); galleryUploadBox.classList.remove('open');
+            await galleryRef.push(entry); galleryForm.reset(); galleryUploadBox.classList.remove('open'); galleryUploadBox.style.display = 'none';
         } catch (err) {
             console.error(err);
             alert(err && /permission/i.test(String(err.code || err.message)) ? M[lang].permDenied : M[lang].galErr);
@@ -1050,7 +1062,7 @@
         } else {
             authBtn.innerHTML = `<span class="mini-avatar">👤</span><span class="nm">${m.login}</span>`;
             authMenu.innerHTML = `<h4>${m.menuTitle}</h4><p>${m.menuSub}</p>${IN_APP ? `<div class="warn">${m.inApp}</div>` : ''}<button type="button" class="sso" id="ssoGoogle">🟢 ${m.withGoogle}</button>`;
-            $('ssoGoogle').addEventListener('click', () => signIn('google'));
+            $('ssoGoogle').addEventListener('click', () => signIn());
         }
         $('regTitle').textContent = regIsEdit ? m.regTitleEdit : m.regTitleNew;
         $('regSub').textContent = regIsEdit ? m.regSubEdit : m.regSubNew;
