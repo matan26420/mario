@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>M.R. הכל לבית</title>
-    <meta name="description" content="M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע. Услуги по дому от Кирьят-Шмоны до Беэр-Шевы.">
-
-    <meta property="og:title" content="M.R. הכל לבית – שיפוצים, אינסטלציה, חשמל והובלות">
+<meta name="description" content="M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע. Услуги по дому от Кирьят-Шмоны до Беэр-Шевы.">
+<meta property="og:title" content="M.R. הכל לבית – שיפוצים, אינסטלציה, חשמל והובלות">
     <meta property="og:description" content="שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#007bff">
-    <!-- נתונים מובנים לגוגל -->
+<link rel="canonical" href="https://matan26420.github.io/M.R--/">
+<meta property="og:image" content="https://matan26420.github.io/M.R--/1793908641410.jpg">
+<!-- נתונים מובנים לגוגל -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -30,6 +31,7 @@
     </script>
     <!-- חיבור מוקדם לשרתים לטעינה מהירה יותר -->
     <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://mr-services26-default-rtdb.firebaseio.com" crossorigin>
     <link rel="dns-prefetch" href="https://api.imgbb.com">
     <link rel="dns-prefetch" href="https://api.cloudinary.com">
@@ -77,7 +79,7 @@
         .auth-menu .lnk { display: block; width: 100%; background: none; border: 0; padding: 8px 4px; text-align: inherit; cursor: pointer; font-family: inherit; font-size: 14px; color: #0056b3; }
         .auth-menu .lnk.out { color: #a12727; }
         .auth-menu .warn { background: #fff6e5; border: 1px solid #ffe2ab; color: #8a5a00; border-radius: 8px; padding: 8px; font-size: 12px; margin-bottom: 8px; line-height: 1.5; }
- .reg-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9000; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
+        .reg-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9000; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
         .reg-modal.open { display: flex; }
         .reg-card { background: #fff; border-radius: 14px; padding: 20px; width: 100%; max-width: 420px; box-sizing: border-box; text-align: right; box-shadow: 0 10px 40px rgba(0,0,0,0.35); max-height: 95vh; overflow-y: auto; }
         html[dir="ltr"] .reg-card { text-align: left; }
@@ -233,7 +235,7 @@
         .review-date { font-size: 11px; color: #8a93a3; margin-top: 10px; }
         .more-btn { display: block; margin: 8px auto 0; background: #fff; color: #007bff; border: 2px solid #007bff; border-radius: 999px; padding: 8px 22px; font-weight: bold; cursor: pointer; font-family: inherit; font-size: 14px; }
         .more-btn:hover { background: #007bff; color: #fff; }
-        .other-reviews { background: #f4f8ff; border-radius: 8px; padding: 14px; margin-top: 20px; text-align: center; }
+.other-reviews { background: #f4f8ff; border-radius: 8px; padding: 14px; margin-top: 20px; text-align: center; }
         .other-reviews p { margin: 0 0 10px; font-weight: bold; color: #444; }
         .other-reviews .social-btns-row { gap: 10px; }
         .google-btn { background: #4285f4; }
@@ -250,8 +252,123 @@
         .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; align-items: center; justify-content: center; padding: 20px; }
         .lightbox.open { display: flex; }
         .lightbox img { max-width: 95%; max-height: 90vh; border-radius: 8px; box-shadow: 0 4px 25px rgba(0,0,0,0.5); }
-
         footer { margin-top: 30px; font-size: 13px; color: #777; border-top: 1px solid #eee; padding-top: 15px; }
+.admin-head{font-weight:bold;font-size:18px;color:#0b3d7a;margin-bottom:10px}.admin-head small{font-weight:normal;color:#8a93a3;font-size:12px}
+        .admin-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;border-bottom:2px solid #e1e8f5;padding-bottom:10px}
+        .admin-tabs button{flex:1;min-width:110px;border:1px solid #bcd6f5;background:#fff;color:#0b3d7a;border-radius:8px;padding:9px 8px;font-weight:bold;font-size:13px;cursor:pointer;font-family:inherit}
+        .admin-tabs button.on{background:#007bff;color:#fff;border-color:#007bff}
+        .admin-pane{display:none}.admin-pane.on{display:block}
+
+        /* ===== מראה מודרני ונקי (ללא שינוי מבנה) ===== */
+        body{font-family:'Heebo','Segoe UI',Tahoma,sans-serif;line-height:1.65;padding:14px}
+        .container{max-width:680px;padding:26px;border-radius:22px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.28)}
+        h1{font-size:30px;font-weight:800;color:#0f2a47;margin:6px 0 4px;letter-spacing:-.3px}
+        .container>p{color:#5b6675;font-size:16px;margin:0 0 6px}
+        h2{color:#0f2a47;font-size:21px;font-weight:800;text-align:start;margin:34px 0 14px;padding-inline-start:12px;border-inline-start:5px solid #1a73e8}
+        .brand-logo-img{width:180px;height:180px;border-radius:50%;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+        .top-brand-bar{gap:18px;margin-bottom:22px}
+        .business-card-section,.signature-container{box-shadow:0 4px 14px rgba(15,42,71,.1);border:1px solid #edf1f7}
+        .services-grid,.moves-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+        a.btn,button.btn{background:#1a73e8;border-radius:12px;padding:14px 10px;font-weight:700;box-shadow:0 2px 8px rgba(26,115,232,.25);transition:background .15s,transform .15s}
+        a.btn:hover,button.btn:hover{background:#1558b8;transform:translateY(-1px)}
+        .info-box{background:#f6f9fe;border:1px solid #e3ebf7;border-radius:14px;padding:14px 16px}
+        .info-box .row{border-bottom:1px solid #e3ebf7;padding:7px 0}
+        .social-links{margin:20px 0}
+        .social-btn{border-radius:12px;padding:12px 18px;font-weight:700;transition:transform .15s}
+        .social-btn:hover{transform:translateY(-1px)}
+        .emergency-box{border:1px solid #f1b9bf;background:#fff7f7;border-radius:16px;padding:20px}
+        .gallery-section,.reviews-section{background:#f8fafd;border:1px solid #e3ebf7;border-radius:16px;padding:20px}
+        .review-card{border:1px solid #e3ebf7;border-radius:14px;padding:14px 16px;box-shadow:none}
+        .review-image{border-radius:10px}
+        .form-group input,.form-group select,.form-group textarea{border:1px solid #d3dbe8;border-radius:10px;padding:11px;background:#fff}
+        .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:0;border-color:#1a73e8;box-shadow:0 0 0 3px rgba(26,115,232,.18)}
+        .lang-switch button,.auth-btn{border-color:#1a73e8;color:#1a73e8}.lang-switch button.on{background:#1a73e8;color:#fff}
+        .more-btn{border-color:#1a73e8;color:#1a73e8}.more-btn:hover{background:#1a73e8}
+        footer{margin-top:34px;color:#8a93a3}
+        a:focus-visible,button:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+        html{scroll-behavior:smooth}
+        @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+        @media (max-width:520px){.container{padding:18px;border-radius:18px}h1{font-size:26px}.brand-logo-img{width:150px;height:150px}.services-grid,.moves-grid{grid-template-columns:1fr 1fr}}
+        /* ===== אזורים, שעות, חירום, הודעת ברוכים הבאים ===== */
+        .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;text-align:start}
+        .step{background:#f6f9fe;border:1px solid #e3ebf7;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px}
+        .step .n{width:30px;height:30px;border-radius:50%;background:#1a73e8;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:4px}
+        .step b{color:#0f2a47}.step small{color:#667085;line-height:1.5}
+        .area-card{background:linear-gradient(135deg,#f3f8ff,#eaf3ff);border:1px solid #d8e6fa;border-radius:16px;padding:20px;text-align:center}
+        .area-route{display:flex;align-items:center;justify-content:center;gap:12px;font-weight:800;font-size:18px;color:#0f2a47}
+        .area-route i{flex:0 1 90px;height:3px;border-radius:3px;background:linear-gradient(90deg,#1a73e8,#7dc0ff)}
+        .area-title{margin:10px 0;color:#1a73e8;font-weight:700}
+        .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+        .chips span{background:#fff;border:1px solid #cfe0f7;color:#0f2a47;border-radius:999px;padding:6px 14px;font-size:14px}
+        .area-note{margin:14px 0 0;font-size:13px;color:#667085}
+        .hours-card{background:#fff;border:1px solid #e3ebf7;border-radius:16px;padding:8px 16px 4px;box-shadow:0 2px 10px rgba(15,42,71,.06)}
+        .hours-top{text-align:start;padding:8px 0}
+        .open-badge{display:inline-block;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700}
+        .open-badge.on{background:#e3f8ea;color:#12803a}.open-badge.off{background:#f1f2f5;color:#667085}
+        .hours-row{display:flex;justify-content:space-between;align-items:center;padding:12px 10px;border-top:1px solid #eef2f8;border-radius:8px}
+        .hours-row b{direction:ltr;color:#0f2a47}.hours-row b.emerg{direction:inherit;color:#c0392b}
+        .hours-row.today{background:#eef5ff;font-weight:700}
+        .emergency-box{text-align:start}
+        .em-lead{margin:0 0 14px;color:#444}
+        .em-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+        @media (max-width:560px){.em-cols{grid-template-columns:1fr}}
+        .em-card,.em-safe{background:#fff;border:1px solid #f3cdd1;border-radius:12px;padding:12px 14px}
+        .em-safe{background:#f1f8ff;border-color:#cfe3fa;margin-bottom:16px}
+        .em-card h4,.em-safe h4{margin:0 0 6px;color:#b01e2c;font-size:16px}.em-safe h4{color:#0b63ce}
+        .em-card ul,.em-safe ul{margin:0;padding-inline-start:18px;color:#444;line-height:1.7;font-size:14px}
+        .toast{top:16px;bottom:auto;transform:translateX(-50%) translateY(-30px);background:linear-gradient(135deg,#1a73e8,#4aa3ff);border-radius:999px;padding:12px 26px;font-size:16px;font-weight:700;box-shadow:0 10px 30px rgba(26,115,232,.45)}
+        .toast.show{transform:translateX(-50%) translateY(0);animation:pop .5s ease}
+        @keyframes pop{0%{transform:translateX(-50%) translateY(-30px) scale(.9)}60%{transform:translateX(-50%) translateY(4px) scale(1.04)}100%{transform:translateX(-50%) translateY(0) scale(1)}}
+       /* ===== שדרוג: איך זה עובד, אזורים, שעות, חירום ===== */
+        .steps{counter-reset:s;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;align-items:stretch}
+        .step{background:#fff;border:1px solid #dfe8f5;border-radius:16px;padding:20px 16px 16px;gap:8px;text-align:start;position:relative;box-shadow:0 4px 14px rgba(15,42,71,.07)}
+        .step .n{width:38px;height:38px;font-size:18px;box-shadow:0 4px 10px rgba(26,115,232,.35);margin:0 0 4px}
+        .step h3{margin:0;font-size:17px;line-height:1.4;color:#0f2a47}
+        .step p{margin:0;color:#4b5565;font-size:14.5px;line-height:1.7}
+        .regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:12px;text-align:start}
+        .reg{background:#fff;border:1px solid #d8e6fa;border-radius:14px;padding:12px 14px}
+        .reg h3{margin:0 0 8px;font-size:15px;color:#1a73e8}
+        .reg .chips{justify-content:flex-start;gap:6px}.reg .chips span{font-size:13px;padding:4px 11px;background:#f3f8ff}
+        .hours-row{flex-direction:column;align-items:stretch;gap:6px}
+        .hr-main{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:16px}
+        .hr-em{display:inline-flex;align-self:flex-start;background:#fdecee;color:#c0182b;border:1px solid #f4b6bd;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:800}
+        .hours-row.sat{background:#fff5f5}.hours-row.sat .hr-em{background:#c0182b;color:#fff;border-color:#c0182b}
+        .hours-note{margin:10px 4px 8px;font-size:13px;color:#8a1f2b;background:#fff5f5;border-radius:10px;padding:8px 12px;text-align:start}
+        .em-card ul,.em-safe ul,.em-terms ul{line-height:1.8}
+        .em-card li,.em-safe li,.em-terms li{margin-bottom:6px}
+        .em-hint{margin:8px 0 0;font-size:13px;color:#667085}
+        .em-safe{margin-bottom:12px}
+        .em-terms{background:#fffaf0;border:1px solid #ffe2ab;border-radius:12px;padding:12px 14px;margin-bottom:16px}
+        .em-terms h4{margin:0 0 6px;color:#8a5a00;font-size:16px}
+        .em-terms ul{margin:0;padding-inline-start:18px;color:#444;font-size:14px}
+        @media (max-width:560px){.hr-main{font-size:15px}}
+        /* ===== גרסה 3: ציר זמן, מסלול כיסוי, חיווי חי, חירום מורחב ===== */
+        .tl{list-style:none;margin:0 0 16px;padding:0;text-align:start}
+        .tl-item{display:flex;gap:14px;position:relative;padding-bottom:18px}
+        .tl-item:not(:last-child)::before{content:'';position:absolute;inset-inline-start:19px;top:42px;bottom:2px;width:2px;background:linear-gradient(#1a73e8,#cfe0f7)}
+        .tl-n{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:#1a73e8;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(26,115,232,.35)}
+        .tl-body{flex:1;background:#f6f9fe;border:1px solid #e3ebf7;border-radius:14px;padding:12px 16px}
+        .tl-body h3{margin:0 0 4px;font-size:17px;color:#0f2a47}.tl-body p{margin:0;color:#4b5565;font-size:14.5px;line-height:1.75}
+        .price-box{background:#fffaf0;border:1px solid #ffe2ab;border-radius:14px;padding:14px 16px;text-align:start}
+        .price-box h4{margin:0 0 8px;color:#8a5a00;font-size:16px}
+        .price-box ul{margin:0;padding-inline-start:18px;color:#444;font-size:14.5px;line-height:1.8}.price-box li{margin-bottom:5px}
+        .area-calm{background:linear-gradient(180deg,#f7faff,#eef5ff);border:1px solid #e0ebfa;border-radius:18px;padding:26px 18px;text-align:center}
+        .ac-line{display:flex;align-items:center;justify-content:center;gap:0;max-width:220px;margin:0 auto 16px}
+        .ac-line i{width:12px;height:12px;border-radius:50%;background:#1a73e8;flex:0 0 12px}
+        .ac-line span{flex:1;height:2px;background:linear-gradient(90deg,#1a73e8,#9cc8fb,#1a73e8);border-radius:2px}
+        .ac-main{margin:0;font-size:22px;font-weight:800;color:#0f2a47;letter-spacing:-.2px}
+        .ac-sub{margin:6px 0 0;font-size:15px;color:#667085}
+                .status{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;margin:0 0 6px;margin-inline-end:8px}
+        .status::before{content:'';width:10px;height:10px;border-radius:50%;flex:0 0 10px}
+        .status.on{background:#e6f8ec;color:#12803a}.status.on::before{background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulseG 1.8s infinite}
+        .status.off{background:#fdecee;color:#b01e2c}.status.off::before{background:#ef4444}
+        @keyframes pulseG{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+        .em-flow,.em-ready{background:#fff;border:1px solid #f3cdd1;border-radius:12px;padding:12px 14px;margin-bottom:12px}
+        .em-ready{background:#f6fbf7;border-color:#cfe9d6}.em-ready h4{color:#12803a}
+        .em-flow h4,.em-ready h4{margin:0 0 6px;font-size:16px;color:#b01e2c}
+        .em-flow ol{margin:0;padding-inline-start:20px;color:#444;font-size:14px;line-height:1.8}.em-flow li{margin-bottom:6px}
+        .em-ready ul{margin:0;padding-inline-start:18px;color:#444;font-size:14px;line-height:1.8}
+        @media (prefers-reduced-motion:reduce){.status.on::before{animation:none}}
     </style>
 </head>
 <body>
@@ -278,7 +395,7 @@
 
     <h1>M.R. הכל לבית</h1>
     <p data-ru="Комплексный, профессиональный и быстрый сервис от Кирьят-Шмоны до Беэр-Шевы">שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע</p>
-  <div class="social-links">
+    <div class="social-links">
         <div class="social-btns-row">
             <a href="https://wa.me/972559423309?text=שלום%2C%20אשמח%20לקבל%20פרטים%20נוספים" target="_blank" rel="noopener" class="social-btn whatsapp-btn">💬 WhatsApp · 055-9423309</a>
             <a href="tel:+972559423309" class="social-btn call-btn">📞 <span data-ru="Позвонить">התקשר עכשיו</span></a>
@@ -289,6 +406,17 @@
             <span class="signature-label" data-ru="Подпись компании:">חתימת העסק:</span>
             <img src="IMG_20261021_205959.jpg" alt="חתימה" class="signature-inline-img" loading="lazy" decoding="async">
         </div>
+    </div>
+<h2 data-ru="✨ Как это работает">✨ איך זה עובד</h2>
+    <ol class="tl"><li class="tl-item"><span class="tl-n">1</span><div class="tl-body"><h3 data-ru="Связываетесь и описываете проблему">יוצרים קשר ומתארים את התקלה</h3><p data-ru="Звоните или пишите нам в WhatsApp и коротко расскажите, что случилось. Лучше отправить фото или короткое видео проблемы — так мы быстро поймём, что нужно, и приедем подготовленными.">מתקשרים או כותבים לנו בוואטסאפ ומספרים בקצרה מה קרה. מומלץ לשלוח תמונה או סרטון קצר של הבעיה, כך אפשר להבין מהר מה צריך ולהגיע מוכנים.</p></div></li><li class="tl-item"><span class="tl-n">2</span><div class="tl-body"><h3 data-ru="Первичная диагностика и предварительная цена">אבחון ראשוני והצעת מחיר ראשונית</h3><p data-ru="По описанию и фото делаем первичную диагностику, называем предварительную цену — прозрачную и с учётом ваших интересов, и согласуем удобное время приезда.">לפי התיאור והתמונות עושים אבחון ראשוני ונותנים הצעת מחיר ראשונית, שקופה ומתחשבת בכם, ומתאמים הגעה בזמן שנוח לכם.</p></div></li><li class="tl-item"><span class="tl-n">3</span><div class="tl-body"><h3 data-ru="Работа, финальная проверка и итоговая цена">ביצוע, בדיקה סופית ומחיר סופי</h3><p data-ru="Приезжаем в назначенное время, выполняем работу профессионально и аккуратно, в конце вместе всё проверяем и даём гарантию на работу. Итоговая цена определяется по завершении работы.">מגיעים בזמן שנקבע, מבצעים עבודה מקצועית ונקייה, בודקים הכול יחד איתכם בסוף, ונותנים אחריות על העבודה. המחיר הסופי נקבע בסיום העבודה.</p></div></li></ol>
+    <div class="price-box">
+        <h4 data-ru="💬 Как формируется цена — честно и прозрачно">💬 איך עובד התמחור – בשקיפות מלאה</h4>
+        <ul>
+            <li data-ru="<b>Первоначальное предложение</b> — это честная и прозрачная оценка, составленная с учётом ваших интересов.">הצעת המחיר הראשונית היא <b>הערכה כנה, שקופה ומתחשבת בלקוח</b>.</li>
+            <li data-ru="<b>Она не окончательная и не фиксированная:</b> цена может измениться в любой работе, в любом проекте и на любом этапе — в зависимости от объёма, материалов, сложности и времени, которые выясняются на месте.">היא <b>אינה סופית או קבועה</b>: המחיר יכול להשתנות בכל עבודה, בכל פרויקט ובכל שלב, בהתאם להיקף, לחומרים, למורכבות ולזמן שמתגלים בפועל.</li>
+            <li data-ru="<b>Итоговая цена определяется по завершении</b> работы или проекта, и мы стараемся сообщать вам об изменениях.">ההצעה נועדה לתת לכם כיוון מראש, <b>והמחיר הסופי נקבע בסיום העבודה או הפרויקט</b>. נשתדל לעדכן אתכם בהתאם.</li>
+            <li data-ru="<b>Исключение — перевозки:</b> там чаще всего можно сразу назвать конкретную цену, и это быстрее.">בתחומים כמו <b>הובלות</b> אפשר לרוב לתת מחיר ישיר ומהיר יותר.</li>
+        </ul>
     </div>
     <h2 data-ru="Выберите услугу">בחרו שירות</h2>
     <div class="services-grid">
@@ -301,7 +429,7 @@
         <a class="btn" data-ru="📐 Ремонт" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בשיפוצים.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">📐 שיפוצים</a>
         <a class="btn" data-ru="🪚 Гипсокартон" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בעבודות%20גבס.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🪚 עבודות גבס</a>
     </div>
-    <h2 data-ru="🚚 Перевозки">🚚 הובלות</h2>
+<h2 data-ru="🚚 Перевозки">🚚 הובלות</h2>
     <div class="moves-grid">
         <a class="btn" data-ru="🚛 Большие перевозки" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בהובלות%20גדולות.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🚛 הובלות גדולות</a>
         <a class="btn" data-ru="📦 Малые перевозки" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בהובלות%20קטנות.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">📦 הובלות קטנות</a>
@@ -310,22 +438,37 @@
     </div>
 
     <h2 data-ru="📍 Район работы">📍 אזור פעילות</h2>
-    <div class="info-box" data-ru="Работаем <b>от Кирьят-Шмоны до Беэр-Шевы</b>">אנחנו פעילים <b>מקרית שמונה ועד באר שבע</b></div>
-
-    <h2 data-ru="🕒 Часы работы">🕒 שעות פעילות</h2>
-    <div class="info-box">
-        <div class="row"><span data-ru="Воскресенье – четверг">ראשון – חמישי</span><b>08:00 – 20:00</b></div>
-        <div class="row"><span data-ru="Пятница">שישי</span><b>09:00 – 14:00</b></div>
-        <div class="row"><span data-ru="Суббота">שבת</span><b style="color:#a12727" data-ru="Только экстренные случаи">מקרה חירום בלבד</b></div>
+    <div class="area-calm">
+        <div class="ac-line"><i></i><span></span><i></i></div>
+        <p class="ac-main" data-ru="От Кирьят-Шмоны до Беэр-Шевы">מקרית שמונה ועד באר שבע</p>
+        <p class="ac-sub" data-ru="Будем рады приехать к вам">נשמח להגיע אליכם</p>
     </div>
-    <h2 data-ru="🚨 Срочный вызов">🚨 שירות חירום</h2>
+    <h2 data-ru="🕒 Часы работы">🕒 שעות פעילות</h2>
+    <div class="hours-card">
+        <div class="hours-top"><span class="status" id="openNow"></span><span class="status" id="emNow"></span></div>
+        <div class="hours-row" data-d="0,4"><div class="hr-main"><span data-ru="Воскресенье – четверг">ראשון – חמישי</span><b>08:00 – 20:00</b></div><div class="hr-em"><span data-ru="🚨 Экстренные вызовы: круглосуточно">🚨 חירום: 24 שעות</span></div></div>
+        <div class="hours-row" data-d="5"><div class="hr-main"><span data-ru="Пятница">שישי</span><b>09:00 – 14:00</b></div><div class="hr-em"><span data-ru="🚨 Экстренные вызовы: круглосуточно">🚨 חירום: 24 שעות</span></div></div>
+        <div class="hours-row sat" data-d="6"><div class="hr-main"><span data-ru="Суббота">שבת</span><b class="emerg" data-ru="Только экстренные случаи">מקרה חירום בלבד</b></div><div class="hr-em"><span data-ru="Без обычных часов работы — только срочные вызовы по телефону">ללא שעות פעילות רגילות, רק קריאות חירום בתיאום טלפוני</span></div></div>
+        <p class="hours-note" data-ru="Стоимость экстренного вызова и работы в субботу включает надбавку за срочность — о ней сообщаем заранее по телефону.">העלות בקריאת חירום ובשבת כוללת תוספת חירום, שנמסרת מראש בטלפון.</p>
+    </div>
+    <h2 data-ru="🚨 Срочные услуги">🚨 שירותי חירום</h2>
     <div class="emergency-box">
-        <h3 data-ru="Что включает срочный вызов и как подготовиться заранее:">מה כולל שירות חירום ואיך נערכים מראש:</h3>
-        <ul class="emergency-tips" data-ru="<li><b>Когда обращаться:</b> протечка/прорыв воды, короткое замыкание или искрение, срочный ремонт или экстренная перевозка.</li><li><b>Как мы работаем:</b> быстрая оценка ситуации и выезд по возможности, прозрачное согласование условий заранее.</li><li><b>Что отправить сразу:</b> город, этаж/доступ и фото или видео проблемы (если это безопасно).</li>">
-            <li><b>מתי פונים:</b> פיצוץ מים או נזילה פעילה, קצר/תקלת חשמל, מפגע בטיחותי או הובלה דחופה.</li>
-            <li><b>איך זה עובד:</b> תעדוף מהיר, בירור פרטים מראש ותיאום ברור לפני יציאה/תחילת עבודה.</li>
-            <li><b>מה כדאי לשלוח מיד:</b> עיר וכתובת/קומה, ותמונה או סרטון קצר (רק אם בטוח לצלם).</li>
-        </ul>
+        <p class="em-lead" data-ru="Всё описано заранее, чтобы не было недопонимания: что считается экстренным случаем, как проходит вызов, что делать до нашего приезда и на каких условиях мы работаем.">הכול כתוב כאן מראש כדי שלא יהיו אי-הבנות: מה נחשב מקרה חירום, איך מתנהלת הקריאה, מה עושים עד שמגיעים ובאילו תנאים אנחנו עובדים.</p>
+        <div class="em-cols">
+            <div class="em-card"><h4 data-ru="🔔 Что считается экстренным случаем">🔔 מה נחשב מקרה חירום</h4><ul><li data-ru="Прорыв трубы или активная протечка">פיצוץ בצנרת או נזילה פעילה</li><li data-ru="Затопление дома или офиса">הצפה בבית או בעסק</li><li data-ru="Короткое замыкание, искры или запах гари">קצר חשמלי, ניצוצות או ריח שרוף</li><li data-ru="Полное отсутствие света в квартире (неисправность щитка)">הפסקת חשמל מלאה בדירה (תקלה בלוח)</li><li data-ru="Заклинившая дверь или замок">דלת או מנעול תקועים</li><li data-ru="Угроза безопасности или срочная перевозка/вывоз">מפגע בטיחותי או הובלה/פינוי דחוף</li></ul>
+                <p class="em-hint" data-ru="Неисправность, которая может подождать до рабочего дня (например, капающий кран без потока воды), лучше согласовать в обычные часы работы.">תקלה שיכולה לחכות ליום עבודה רגיל (למשל טפטוף קל בברז) כדאי לתאם בשעות הפעילות הרגילות.</p></div>
+            <div class="em-card"><h4 data-ru="📲 Что отправить сразу">📲 מה לשלוח מיד</h4><ul><li data-ru="Город, полный адрес, этаж и код подъезда">עיר, כתובת מלאה, קומה וקוד כניסה</li><li data-ru="Фото или короткое видео проблемы, чтобы мы приехали с нужным оборудованием (только если это безопасно)">תמונה או סרטון קצר של התקלה – כדי שנגיע עם הציוד הנכון (רק אם בטוח לצלם)</li><li data-ru="Что произошло, когда началось и есть ли другой ущерб">מה קרה, מתי זה התחיל ואם יש נזק למשהו נוסף</li><li data-ru="Телефон, по которому вы на связи">מספר טלפון זמין</li></ul></div>
+        </div>
+        <div class="em-flow"><h4 data-ru="🧭 Как проходит экстренный вызов">🧭 איך מתנהלת קריאת חירום</h4><ol>
+            <li data-ru="<b>Вы звоните или пишете в WhatsApp</b> (по срочным делам лучше позвонить) и отправляете адрес с фото или видео.">מתקשרים (בחירום מומלץ טלפון) או כותבים בוואטסאפ ושולחים כתובת, ואם אפשר גם תמונה או סרטון.</li>
+            <li data-ru="<b>Короткий разговор:</b> уточняем, что произошло, даём указания по безопасности и первичную оценку.">שיחה קצרה: מבררים מה קרה, נותנים הנחיות בטיחות והערכה ראשונית.</li>
+            <li data-ru="<b>Предварительная цена с надбавкой за срочность</b> сообщается и согласуется по телефону до выезда.">הצעת מחיר ראשונית, כולל תוספת חירום, נמסרת ומאושרת מראש בטלפון לפני יציאה לדרך.</li>
+            <li data-ru="<b>Выезд:</b> сообщаем ориентировочное время приезда по месту и загруженности.">יציאה לדרך, ומוסרים זמן הגעה משוער לפי המיקום והעומס.</li>
+            <li data-ru="<b>На месте:</b> сначала останавливаем ущерб и обеспечиваем безопасность, затем выполняем ремонт. Если на месте не хватает детали, согласуем завершение отдельно.">במקום: קודם עוצרים את הנזק ומבטיחים בטיחות, ואז מבצעים את התיקון. אם חסר חלק ואי אפשר להשלים במקום, מתאמים השלמה בנפרד.</li>
+            <li data-ru="<b>В конце:</b> проверяем результат вместе с вами, и тогда определяется итоговая цена.">בסיום בודקים את התוצאה יחד איתכם, ואז נקבע המחיר הסופי.</li></ol></div>
+            <div class="em-safe"><h4 data-ru="🛡️ Что делать, пока мы в пути">🛡️ מה עושים עד שמגיעים</h4><ul><li data-ru="<b>Протечка или прорыв:</b> перекройте главный водяной кран, если он доступен."><b>נזילה או פיצוץ:</b> סגרו את הברז הראשי של המים, אם הוא נגיש.</li><li data-ru="<b>Замыкание или запах гари:</b> опустите главный автомат в щитке (сухими руками, стоя на сухой поверхности). Не трогайте неисправный прибор и не тушите электрический огонь водой."><b>קצר או ריח שרוף:</b> הורידו את המפסק הראשי בלוח החשמל (בידיים יבשות ועמידה על משטח יבש). אל תיגעו במכשיר התקול ואל תכבו אש חשמלית במים.</li><li data-ru="<b>Вода и электричество вместе:</b> не прикасайтесь к электроприборам и щитку, если пол мокрый — дождитесь наших указаний."><b>מים וחשמל יחד:</b> אל תיגעו במכשירי חשמל או בלוח אם הרצפה רטובה, והמתינו להנחיה שלנו.</li><li data-ru="<b>Затопление или мокрый потолок:</b> не стойте под вздувшимся или протекающим потолком, переставьте мебель и технику в сухое место."><b>הצפה או תקרה רטובה:</b> אל תעמדו מתחת לתקרה נפוחה או מטפטפת, והזיזו רהיטים וציוד רגיש למקום יבש.</li><li data-ru="<b>Дети и животные:</b> уведите их от опасной зоны и освободите проход к месту поломки."><b>ילדים ובעלי חיים:</b> הרחיקו אותם מאזור הסכנה, ושמרו על מעבר פנוי לתקלה.</li><li data-ru="<b>Фиксация:</b> сделайте фото или видео (только если безопасно) и отправьте в WhatsApp, чтобы мы приехали с нужным оборудованием."><b>תיעוד:</b> צלמו תמונה או סרטון (רק אם בטוח) ושלחו בוואטסאפ, כדי שנגיע מוכנים עם הציוד הנכון.</li><li data-ru="<b>Запах газа:</b> не включайте электричество и огонь, проветрите, выйдите из дома и звоните 102."><b>ריח גז:</b> אל תפעילו מתגי חשמל או אש, אוורו, צאו מהבית וחייגו 102.</li><li data-ru="<b>Угроза жизни, огонь, дым или человек заперт внутри?</b> Сначала звоните 101 (скорая), 102 (пожарные) или 100 (полиция) — не ждите нас."><b>סכנת חיים, אש, עשן או אדם שננעל בפנים?</b> קודם כל חייגו 101 (מד״א), 102 (כבאות) או 100 (משטרה) – לא מחכים לנו.</li></ul></div>
+        <div class="em-ready"><h4 data-ru="🧰 Что стоит подготовить заранее">🧰 כדאי להכין מראש</h4><ul><li data-ru="Знать, где главный водяной кран и электрощиток, и чтобы к ним был свободный доступ.">לדעת איפה הברז הראשי של המים ולוח החשמל, ולוודא שהגישה אליהם פנויה.</li><li data-ru="Сохранить наш номер в телефоне: 055-942-3309.">לשמור את מספר הטלפון שלנו בנייד: 055-942-3309.</li><li data-ru="Заранее знать точный адрес, этаж, вход в здание и где припарковаться.">לדעת מראש מה הכתובת המדויקת, הקומה ופרטי הכניסה לבניין וחניה.</li></ul></div>
+        <div class="em-terms"><h4 data-ru="📋 Условия и прозрачность">📋 תנאים ושקיפות</h4><ul><li data-ru="Срочные вызовы принимаем по телефону и в WhatsApp с воскресенья по пятницу. В субботу — только экстренные случаи по предварительной договорённости по телефону.">קריאות חירום מטופלות בטלפון ובוואטסאפ בימים ראשון עד שישי. בשבת – למקרי חירום בלבד ובתיאום טלפוני.</li><li data-ru="Ориентировочное время приезда сообщаем по телефону в зависимости от места и загруженности. Мы стараемся приехать как можно быстрее, но точное время не гарантируем.">זמן ההגעה המשוער נמסר בטלפון לפי המיקום והעומס. אנחנו עושים הכול כדי להגיע מהר, אבל אין התחייבות לשעה מדויקת.</li><li data-ru="Стоимость экстренного вызова и работы в субботу включает надбавку за срочность, которую мы сообщаем и согласуем по телефону до выезда.">העלות בקריאת חירום ובשבת כוללת תוספת חירום, שנמסרת ומאושרת מראש בטלפון לפני היציאה לדרך.</li><li data-ru="Как и в любой работе, первоначальная цена не окончательная: итоговая цена определяется по завершении, исходя из реально выполненного объёма.">כמו בכל עבודה, ההצעה הראשונית אינה סופית: המחיר הסופי נקבע בסיום העבודה, לפי מה שנדרש בפועל.</li></ul></div>
 
         <div class="form-group">
             <label for="emergencyType" data-ru="Тип экстренного случая:">סוג קריאת החירום:</label>
@@ -360,17 +503,14 @@
         </button>
 
         <div class="gallery-upload-box" id="galleryUploadBox">
-            <h3 style="margin-top: 0; color: #007bff;" data-ru="Панель администратора:">פאנל ניהול (למנהל הראשי בלבד):</h3>
-
-            <div class="admin-tools">
-                <button type="button" class="btn" id="statsBtn" data-ru="📊 Статистика посещений">📊 סטטיסטיקת כניסות</button>
-                <button type="button" class="btn" id="backupBtn" style="background:#6f42c1" data-ru="💾 Скачать резервную копию">💾 הורד גיבוי נתונים</button>
-                <button type="button" class="btn" id="usersBtn" style="background:#17803d" data-ru="👥 Список зарегистрированных">👥 רשימת נרשמים</button>
+            <div class="admin-head">👑 <span data-ru="Панель администратора">פאנל ניהול</span> <small data-ru="(видно только вам)">(גלוי רק לך)</small></div>
+            <div class="admin-tabs">
+                <button type="button" class="on" data-pane="add" data-ru="➕ Добавить работу">➕ הוספת עבודה</button>
+                <button type="button" data-pane="stats" data-ru="📊 Статистика">📊 סטטיסטיקה</button>
+                <button type="button" data-pane="users" data-ru="👥 Зарегистрированные">👥 נרשמים</button>
+                <button type="button" data-pane="backup" data-ru="💾 Резервная копия">💾 גיבוי</button>
             </div>
-            <div class="stats-panel" id="statsPanel"></div>
-            <div class="stats-panel" id="usersPanel"></div>
-            <h3 style="color: #007bff;" data-ru="Загрузить новую работу в галерею:">העלאת עבודה חדשה לגלריה:</h3>
-            <form id="galleryForm">
+            <div class="admin-pane on" data-p="add"><form id="galleryForm">
                 <div class="form-group">
                     <label for="galleryCategory" data-ru="Категория работы:">קטגוריית העבודה:</label>
                     <select id="galleryCategory" required>
@@ -389,7 +529,7 @@
                         <option value="הובלות משרדים" data-ru="Перевозки офисов">הובלות משרדים</option>
                     </select>
                 </div>
-                <div class="form-group">
+<div class="form-group">
                     <label for="galleryTitle" data-ru="Краткое описание работы:">תיאור קצר של העבודה:</label>
                     <input type="text" id="galleryTitle" required maxlength="120" placeholder="למשל: שיפוץ חדר אמבטיה / צביעת דירה בכרמיאל" data-ru-ph="Например: Ремонт ванной / Покраска квартиры">
                 </div>
@@ -405,9 +545,12 @@
                 </div>
 
                 <button type="submit" class="btn" id="gallerySubmitBtn" style="width: 100%; border: none; cursor: pointer; font-size: 16px;">פרסם עבודה בגלריה (לפני ואחרי) 📸</button>
-            </form>
+            </form></div>
+            <div class="admin-pane" data-p="stats"><button type="button" class="btn" id="statsBtn" data-ru="📊 Обновить статистику">📊 סטטיסטיקת כניסות</button><div class="stats-panel" id="statsPanel"></div></div>
+            <div class="admin-pane" data-p="users"><button type="button" class="btn" id="usersBtn" style="background:#17803d" data-ru="👥 Обновить список">👥 רשימת נרשמים</button><div class="stats-panel" id="usersPanel"></div></div>
+            <div class="admin-pane" data-p="backup"><button type="button" class="btn" id="backupBtn" style="background:#6f42c1" data-ru="💾 Скачать резервную копию">💾 הורד גיבוי נתונים</button></div>
         </div>
-        <div class="filter-container" style="text-align: right; margin-bottom: 15px;">
+<div class="filter-container" style="text-align: right; margin-bottom: 15px;">
             <label for="filterGalleryCategory" style="font-weight: bold; margin-left: 10px;" data-ru="Фильтр галереи по категории:">סנן גלריה לפי קטגוריה:</label>
             <select id="filterGalleryCategory" style="width: 200px; max-width: 100%; padding: 5px;">
                 <option value="all" data-ru="Показать все">הצג הכל</option>
@@ -556,7 +699,6 @@
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-analytics-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
-
 <script>
     /* ================= הגדרות ================= */
     const IMGBB_API_KEY = "7b4b0bd1f4a6019c1bb0172dd143e46d";
@@ -577,7 +719,7 @@
         appId: "1:714546209261:web:0f552aa41b3d7cf78fc7e4",
         measurementId: "G-TWH4JPSX6N"
     };
-    let database = null, reviewsRef = null, galleryRef = null, usersRef = null, auth = null;
+let database = null, reviewsRef = null, galleryRef = null, usersRef = null, auth = null;
     let firebaseReady = false;
 
     function initFirebaseApp() {
@@ -714,8 +856,8 @@
             backupDone: 'Резервная копия скачана.',
             backupErr: 'Ошибка создания резервной копии.'
         }
-    };
-    /* ================= כלים, סטטיסטיקה, גלריה ותגובות ================= */
+        };
+/* ================= כלים, סטטיסטיקה, גלריה ותגובות ================= */
     function escapeHTML(str) {
         if (str === undefined || str === null) return '';
         return String(str).replace(/[&<>'"]/g,
@@ -748,14 +890,28 @@
         (Array.isArray(urls) ? urls : []).forEach((u, i) => { if (isSafeUrl(u)) grid.appendChild(makeImg(u, Array.isArray(backups) ? backups[i] : '', alt)); });
         return grid;
     }
+    function updateOpenNow() {
+        const b = $('openNow'), e = $('emNow'); if (!b || !e) return;
+        const p = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Jerusalem', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
+        const g = t => p.find(x => x.type === t).value;
+        const n = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[g('weekday')], m = (+g('hour') % 24) * 60 + (+g('minute'));
+        const open = n <= 4 ? (m >= 480 && m < 1200) : n === 5 ? (m >= 540 && m < 840) : false;
+        const ru = lang === 'ru';
+        document.querySelectorAll('.hours-row').forEach(r => { const d = r.dataset.d.split(','); r.classList.toggle('today', +d[0] <= n && n <= +d[d.length - 1]); });
+        b.className = 'status ' + (open ? 'on' : 'off');
+        b.textContent = open ? (ru ? 'Сейчас открыто' : 'פתוח עכשיו')
+            : n === 6 ? (ru ? 'Суббота — только экстренные случаи' : 'שבת – מקרה חירום בלבד')
+            : (ru ? 'Сейчас закрыто — экстренные услуги доступны' : 'סגור כעת – שירותי חירום זמינים');
+        e.className = 'status on';
+        e.textContent = n === 6 ? (ru ? 'Экстренные услуги: по телефону' : 'שירותי חירום זמינים בתיאום טלפוני') : (ru ? 'Экстренные услуги доступны' : 'שירותי חירום זמינים');
+    }
+    setInterval(updateOpenNow, 60000);
     function updateEmergencyLink() {
         if (!emergencyTypeEl || !emergencyCityEl || !emergencyWaBtn) return;
         const selectedOption = emergencyTypeEl.options[emergencyTypeEl.selectedIndex];
-        const typeText = (lang === 'ru' && selectedOption && selectedOption.dataset.ru) ? selectedOption.dataset.ru : emergencyTypeEl.value;
-        const cityText = emergencyCityEl.value.trim() || (lang === 'ru' ? 'не указан' : 'לא צוין');
-        const msg = lang === 'ru'
-            ? `🚨 СРОЧНЫЙ ВЫЗОВ – M.R.\nТип случая: ${typeText}\nГород/район: ${cityText}\nПрикрепляю фото/видео и детали:`
-            : `🚨 קריאת חירום – M.R. הכל לבית\nסוג המקרה: ${typeText}\nעיר/אזור: ${cityText}\nמצרף תמונה/וידאו ופרטים:`;
+        const typeText = emergencyTypeEl.value;
+        const cityText = emergencyCityEl.value.trim() || 'לא צוין';
+        const msg = `🚨 קריאת חירום – M.R. הכל לבית\nסוג המקרה: ${typeText}\nעיר/אזור: ${cityText}\nמצרף תמונה/וידאו ופרטים:`;
         emergencyWaBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
     }
     function setLang(l) {
@@ -777,7 +933,7 @@
         ratingText.innerHTML = M[l].rating(reviewRatingInput.value);
         if (!submitBtn.disabled) submitBtn.innerHTML = M[l].send;
         if (!gallerySubmitBtn.disabled) gallerySubmitBtn.innerHTML = M[l].galSend;
-        updateEmergencyLink(); renderAuthUI(); renderGallery(); renderReviews();
+        updateEmergencyLink(); updateOpenNow(); renderAuthUI(); renderGallery(); renderReviews();
         if (isAdmin() && statsPanel.classList.contains('open') && lastStats) renderStats(lastStats);
     }
     function catLabel(cat) {
@@ -853,7 +1009,7 @@
         return { urls, backups, hasBackup: backups.some(Boolean) };
     }
 
-    function incr(ref) { return ref.transaction(v => (v || 0) + 1); }
+    function incr(ref) { return ref.set(firebase.database.ServerValue.increment(1)); }
     function trackVisit() {
         if (!database) return;
         try { if (sessionStorage.getItem('mrCounted')) return; sessionStorage.setItem('mrCounted', '1'); } catch (e) {}
@@ -904,7 +1060,7 @@
         card.appendChild(b);
     }
     function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
-    statsBtn.addEventListener('click', async () => {
+statsBtn.addEventListener('click', async () => {
         if (!adminOk()) return;
         try {
             const snap = await database.ref('stats').once('value'), v = snap.val() || {}, daily = v.daily || {}, today = ymd(new Date());
@@ -947,7 +1103,7 @@
             alert(M[lang].backupDone);
         } catch (e) { console.error(e); alert(M[lang].backupErr); }
     });
-    function renderGallery() {
+function renderGallery() {
         galleryList.innerHTML = '';
         const selectedFilter = filterGalleryCategory.value;
         const filtered = selectedFilter === 'all' ? allGallery : allGallery.filter(item => item && item.category === selectedFilter);
@@ -1010,7 +1166,7 @@
             const more = document.createElement('button'); more.type = 'button'; more.className = 'more-btn'; more.textContent = M[lang].more;
             more.addEventListener('click', () => { reviewsShown += PAGE; renderReviews(); }); reviewsList.appendChild(more);
         }
-    }
+        }
     filterCategory.addEventListener('change', () => { reviewsShown = PAGE; renderReviews(); });
     reviewsList.innerHTML = `<p style="color: #777; text-align: center; padding: 10px;">${M[lang].loading}</p>`;
 
@@ -1031,17 +1187,15 @@
         } catch (err) { console.error(err); alert(M[lang].err); }
         finally { submitBtn.disabled = false; submitBtn.innerHTML = M[lang].send; }
         if (saved) {
-            const waText = lang === 'ru'
-                ? `⭐ Новый отзыв на сайте M.R.\nИмя: ${name}\nУслуга: ${category}\nОценка: ${rating}/5\nОтзыв: ${text}`
-                : `⭐ תגובה חדשה באתר M.R. הכל לבית\nשם: ${name}\nשירות: ${category}\nדירוג: ${rating}/5\nתגובה: ${text}`;
+            const waText = `⭐ תגובה חדשה באתר M.R. הכל לבית\nשם: ${name}\nשירות: ${category}\nדירוג: ${rating}/5\nתגובה: ${text}`;
             const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waText)}`;
             const w = window.open(waUrl, '_blank');
-            if (w) { try { w.opener = null; } catch (e) {} } else window.location.href = waUrl;
+            if (w) { try { w.opener = null; } catch (e) {} } else toast(`<a href="${waUrl}" target="_blank" rel="noopener">לחצו כאן לשליחת התגובה בוואטסאפ</a>`, 15000);
         }
     });
     emergencyTypeEl.addEventListener('change', updateEmergencyLink);
     emergencyCityEl.addEventListener('input', updateEmergencyLink);
-    const authBtn = $('authBtn'), authMenu = $('authMenu'), regModal = $('regModal'), regForm = $('regForm');
+const authBtn = $('authBtn'), authMenu = $('authMenu'), regModal = $('regModal'), regForm = $('regForm');
     const regName = $('regName'), regEmail = $('regEmail'), regPhone = $('regPhone'), regAddress = $('regAddress');
     const regSubmit = $('regSubmit'), regSkip = $('regSkip'), toastEl = $('toast');
     let regIsEdit = false, toastTimer = null;
@@ -1174,6 +1328,12 @@
         }
     }
 
+    document.querySelectorAll('.admin-tabs button').forEach(b => b.addEventListener('click', () => {
+        document.querySelectorAll('.admin-tabs button').forEach(x => x.classList.toggle('on', x === b));
+        document.querySelectorAll('.admin-pane').forEach(p => p.classList.toggle('on', p.dataset.p === b.dataset.pane));
+        const panel = { stats: 'statsPanel', users: 'usersPanel' }[b.dataset.pane];
+        if (panel && !$(panel).innerHTML) $(b.dataset.pane === 'stats' ? 'statsBtn' : 'usersBtn').click();
+    }));
     let savedLang = 'he';
     try { const stored = localStorage.getItem('lang'); if (stored === 'he' || stored === 'ru') savedLang = stored; } catch (e) {}
     paintStars(5); setLang(savedLang); applyAdminUI();
