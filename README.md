@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>M.R. הכל לבית</title>
     <meta name="description" content="M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע. Услуги по дому от Кирьят-Шмоны до Беэр-Шевы.">
+
     <meta property="og:title" content="M.R. הכל לבית – שיפוצים, אינסטלציה, חשמל והובלות">
     <meta property="og:description" content="שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#007bff">
-
     <!-- נתונים מובנים לגוגל -->
     <script type="application/ld+json">
     {
@@ -77,7 +77,7 @@
         .auth-menu .lnk { display: block; width: 100%; background: none; border: 0; padding: 8px 4px; text-align: inherit; cursor: pointer; font-family: inherit; font-size: 14px; color: #0056b3; }
         .auth-menu .lnk.out { color: #a12727; }
         .auth-menu .warn { background: #fff6e5; border: 1px solid #ffe2ab; color: #8a5a00; border-radius: 8px; padding: 8px; font-size: 12px; margin-bottom: 8px; line-height: 1.5; }
-        .reg-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9000; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
+ .reg-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9000; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
         .reg-modal.open { display: flex; }
         .reg-card { background: #fff; border-radius: 14px; padding: 20px; width: 100%; max-width: 420px; box-sizing: border-box; text-align: right; box-shadow: 0 10px 40px rgba(0,0,0,0.35); max-height: 95vh; overflow-y: auto; }
         html[dir="ltr"] .reg-card { text-align: left; }
@@ -233,7 +233,6 @@
         .review-date { font-size: 11px; color: #8a93a3; margin-top: 10px; }
         .more-btn { display: block; margin: 8px auto 0; background: #fff; color: #007bff; border: 2px solid #007bff; border-radius: 999px; padding: 8px 22px; font-weight: bold; cursor: pointer; font-family: inherit; font-size: 14px; }
         .more-btn:hover { background: #007bff; color: #fff; }
-
         .other-reviews { background: #f4f8ff; border-radius: 8px; padding: 14px; margin-top: 20px; text-align: center; }
         .other-reviews p { margin: 0 0 10px; font-weight: bold; color: #444; }
         .other-reviews .social-btns-row { gap: 10px; }
@@ -279,7 +278,7 @@
 
     <h1>M.R. הכל לבית</h1>
     <p data-ru="Комплексный, профессиональный и быстрый сервис от Кирьят-Шмоны до Беэр-Шевы">שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע</p>
-    <div class="social-links">
+  <div class="social-links">
         <div class="social-btns-row">
             <a href="https://wa.me/972559423309?text=שלום%2C%20אשמח%20לקבל%20פרטים%20נוספים" target="_blank" rel="noopener" class="social-btn whatsapp-btn">💬 WhatsApp · 055-9423309</a>
             <a href="tel:+972559423309" class="social-btn call-btn">📞 <span data-ru="Позвонить">התקשר עכשיו</span></a>
@@ -291,7 +290,6 @@
             <img src="IMG_20261021_205959.jpg" alt="חתימה" class="signature-inline-img" loading="lazy" decoding="async">
         </div>
     </div>
-
     <h2 data-ru="Выберите услугу">בחרו שירות</h2>
     <div class="services-grid">
         <a class="btn" data-ru="🚰 Сантехника" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בעבודת%20אינסטלציה.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🚰 אינסטלציה</a>
@@ -371,7 +369,6 @@
             </div>
             <div class="stats-panel" id="statsPanel"></div>
             <div class="stats-panel" id="usersPanel"></div>
-
             <h3 style="color: #007bff;" data-ru="Загрузить новую работу в галерею:">העלאת עבודה חדשה לגלריה:</h3>
             <form id="galleryForm">
                 <div class="form-group">
@@ -410,7 +407,6 @@
                 <button type="submit" class="btn" id="gallerySubmitBtn" style="width: 100%; border: none; cursor: pointer; font-size: 16px;">פרסם עבודה בגלריה (לפני ואחרי) 📸</button>
             </form>
         </div>
-
         <div class="filter-container" style="text-align: right; margin-bottom: 15px;">
             <label for="filterGalleryCategory" style="font-weight: bold; margin-left: 10px;" data-ru="Фильтр галереи по категории:">סנן גלריה לפי קטגוריה:</label>
             <select id="filterGalleryCategory" style="width: 200px; max-width: 100%; padding: 5px;">
@@ -556,10 +552,10 @@
     <img id="lightboxImg" src="" alt="">
 </div>
 <!-- Firebase SDKs -->
-<script defer src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
-<script defer src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
-<script defer src="https://www.gstatic.com/firebasejs/9.23.0/firebase-analytics-compat.js"></script>
-<script defer src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-analytics-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
 
 <script>
     /* ================= הגדרות ================= */
@@ -731,7 +727,10 @@
     $('lightbox').addEventListener('click', closeLightbox);
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
     toggleGalleryUploadBtn.addEventListener('click', () => {
-        if (!isAdmin()) return;
+        if (!isAdmin()) {
+            galleryUploadBox.classList.remove('open');
+            return;
+        }
         galleryUploadBox.classList.toggle('open');
     });
 
@@ -882,17 +881,16 @@
     function applyAdminUI() {
         const a = isAdmin();
         toggleGalleryUploadBtn.style.display = a ? '' : 'none';
-        if (!a) galleryUploadBox.classList.remove('open');
-        galleryUploadBox.style.display = (a && galleryUploadBox.classList.contains('open')) ? 'block' : 'none';
-        statsBtn.style.display = a ? '' : 'none';
-        backupBtn.style.display = a ? '' : 'none';
-        $('usersBtn').style.display = a ? '' : 'none';
         if (!a) {
+            galleryUploadBox.classList.remove('open');
             statsPanel.classList.remove('open');
             statsPanel.innerHTML = '';
             $('usersPanel').classList.remove('open');
             $('usersPanel').innerHTML = '';
         }
+        statsBtn.style.display = a ? '' : 'none';
+        backupBtn.style.display = a ? '' : 'none';
+        $('usersBtn').style.display = a ? '' : 'none';
     }
     async function deleteItem(node, key) {
         if (!adminOk() || !key || !confirm(M[lang].delConfirm)) return;
@@ -985,12 +983,13 @@
             const entry = { category, title, beforeUrls: before.urls, afterUrls: after.urls, date: new Date().toLocaleDateString(lang === 'ru' ? 'ru-RU' : 'he-IL'), createdAt: Date.now() };
             if (before.hasBackup) entry.beforeBackup = before.backups;
             if (after.hasBackup) entry.afterBackup = after.backups;
-            await galleryRef.push(entry); galleryForm.reset(); galleryUploadBox.classList.remove('open'); galleryUploadBox.style.display = 'none';
+            await galleryRef.push(entry); galleryForm.reset(); galleryUploadBox.classList.remove('open');
         } catch (err) {
             console.error(err);
             alert(err && /permission/i.test(String(err.code || err.message)) ? M[lang].permDenied : M[lang].galErr);
         } finally { gallerySubmitBtn.disabled = false; gallerySubmitBtn.innerHTML = M[lang].galSend; }
     });
+
     function renderReviews() {
         reviewsList.innerHTML = '';
         const selectedFilter = filterCategory.value;
