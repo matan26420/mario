@@ -6,11 +6,11 @@
     <title>M.R. הכל לבית</title>
     <meta name="description" content="M.R. הכל לבית – אינסטלציה, חשמל, צבע, שיפוצים, הובלות וניקיון מקרית שמונה ועד באר שבע.">
     <meta property="og:title" content="M.R. הכל לבית – שיפוצים, אינסטלציה, חשמל והובלות">
-    <meta property="og:description" content="שירות מקיף, מקצועי ומהיר מקריית שמונה ועד באר שבע">
+    <meta property="og:description" content="שירות מקיף, מקצועי ומהיר מקרית שמונה ועד באר שבע">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#1a73e8">
     <link rel="canonical" href="https://matan26420.github.io/M.R--/">
-    <meta property="og:image" content="https://matan26420.github.io/M.R--/1793908641410.jpg">
+    <meta property="og:image" content="https://matan26420.github.io/M.R--/1793908727293.jpg">
 <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -132,7 +132,7 @@
     }
     .auth-menu {
         display: none; position: absolute; top: calc(100% + 8px); inset-inline-start: 0;
-        width: 270px; max-width: 80vw; background: #fff; border: 1px solid #e3e8f0;
+        width: 290px; max-width: 85vw; background: #fff; border: 1px solid #e3e8f0;
         border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); padding: 14px; z-index: 50; text-align: right;
     }
     html[dir="ltr"] .auth-menu { text-align: left; }
@@ -154,6 +154,11 @@
         background: #fff6e5; border: 1px solid #ffe2ab; color: #8a5a00;
         border-radius: 8px; padding: 8px; font-size: 12px; margin-bottom: 8px; line-height: 1.5;
     }
+    .top-stats-box {
+        display: none; margin-top: 8px; background: #eef6ff; border: 1px solid #bcd6f5;
+        border-radius: 10px; padding: 10px; font-size: 13px; line-height: 1.8; color: #0f2a47;
+    }
+    .top-stats-box.open { display: block; }
     .reg-modal {
         display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6);
         z-index: 9000; align-items: center; justify-content: center; padding: 16px; overflow-y: auto;
@@ -357,7 +362,7 @@
     .star { position: relative; display: inline-block; color: #dfe4ec; cursor: pointer; user-select: none; }
     .star .fill { position: absolute; top: 0; inset-inline-start: 0; width: 0; overflow: hidden; white-space: nowrap; color: #f5a623; pointer-events: none; }
     .rating-text { margin-top: 8px; font-weight: bold; color: #b36b00; background: #fff6e5; border: 1px solid #ffe2ab; display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; }
- .stars-display { position: relative; display: inline-block; font-size: 17px; letter-spacing: 2px; color: #dfe4ec; direction: ltr; }
+  .stars-display { position: relative; display: inline-block; font-size: 17px; letter-spacing: 2px; color: #dfe4ec; direction: ltr; }
     .stars-display .fill { position: absolute; top: 0; left: 0; overflow: hidden; white-space: nowrap; color: #f5a623; }
     .rating-pill { display: inline-flex; align-items: center; gap: 8px; background: #fff8ea; border: 1px solid #ffe2ab; padding: 4px 10px; border-radius: 999px; }
     .rating-summary { display: none; align-items: center; gap: 18px; background: #fff; border: 1px solid #e3e8f0; border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; }
@@ -413,11 +418,11 @@
     <div id="view-home" class="page-view active">
         <div class="top-brand-bar">
             <div class="logo-halo-wrap" id="logoHalo">
-                <img src="1793908641410.jpg" alt="M.R לוגו" class="brand-logo-img" decoding="async">
+                <img src="1793908727293.jpg" alt="M.R לוגו" class="brand-logo-img" decoding="async">
             </div>
             <div class="secondary-badge-circle" data-ru="Надёжный сервис<br>и гарантия">שירות אמין<br>ומקצועי</div>
             <div class="business-card-section">
-                <img src="1793908727293.jpg" alt="M.R כרטיס ביקור" class="brand-character-img" decoding="async" loading="lazy">
+                <img src="1793908641410.jpg" alt="M.R כרטיס ביקור" class="brand-character-img" decoding="async" loading="lazy">
             </div>
         </div>
         <h1>M.R. הכל לבית</h1>
@@ -429,7 +434,7 @@
                 <a href="https://www.instagram.com/m.r26420" target="_blank" rel="noopener" class="social-btn instagram-btn">📸 Instagram @m.r26420</a>
                 <a href="https://www.tiktok.com/@m.r26420" target="_blank" rel="noopener" class="social-btn tiktok-btn">🎵 TikTok @m.r26420</a>
             </div>
-         <div class="signature-container">
+            <div class="signature-container">
                 <span class="signature-label" data-ru="Подпись компании:">חתימת העסק:</span>
                 <img src="IMG_20261021_205959.jpg" alt="חתימה" class="signature-inline-img" loading="lazy" decoding="async">
             </div>
@@ -448,7 +453,7 @@
                 <span class="status" id="openNow"></span>
                 <span class="status" id="emNow"></span>
             </div>
-            <div class="hours-row" data-d="0,4">
+           <div class="hours-row" data-d="0,4">
                 <div class="hr-main"><span data-ru="Воскресенье – четверг">ראשון – חמישי</span><b>08:00 – 20:00</b></div>
                 <div class="hr-em"><span data-ru="🚨 Экстренные вызовы: круглосуточно">🚨 חירום: 24 שעות</span></div>
             </div>
@@ -516,7 +521,7 @@
             <a class="btn" data-ru="🏢 Перевозки офисов" href="https://wa.me/972559423309?text=שלום%2C%20אני%20מעוניין%20בהובלות%20משרדים.%20נא%20להביא%20לי%20בבקשה%20הצעת%20מחיר%2C%20מצורפות%20תמונות%20או%20וידאו%20או%20גם%20וגם%3A">🏢 הובלות משרדים</a>
         </div>
     </div>
-   <div id="view-emergency" class="page-view">
+    <div id="view-emergency" class="page-view">
         <div class="emergency-box">
             <div class="em-alert-top" data-ru="🚨 СРОЧНЫЙ РЕЖИМ — сначала безопасность и точные данные. При угрозе жизни, газе, огне или травме звоните 102 / 101 / 100.">
                 🚨 מצב חירום — קודם בטיחות ופרטים ברורים. בסכנת חיים, ריח גז, עשן/אש או פציעה פנו קודם לכוחות ההצלה: 102 (כבאות) · 101 (מד״א) · 100 (משטרה).
@@ -549,7 +554,7 @@
                     <li data-ru="<b>Вы звоните или пишете в WhatsApp</b> и отправляете адрес с фото или видео.">מתקשרים או כותבים בוואטסאפ ושולחים כתובת, ואם אפשר גם תמונה או סרטון.</li>
                     <li data-ru="<b>Короткий разговор:</b> уточняем ситуацию, даём меры безопасности и первичную оценку.">שיחה קצרה: מבררים מה קרה, נותנים הנחיות בטיחות והערכה ראשונית.</li>
                     <li data-ru="<b>Предварительная цена с надбавкой за срочность</b> согласуется до выезда.">הצעת מחיר ראשונית, כולל תוספת חירום, נמסרת ומאושרת מראש בטלפון לפני יציאה.</li>
-                    <li data-ru="<b>Выезд:</b> сообщаем ориентировочное время приезда по месту и загруженности.">יציאה לדרך, ומוסרים זמן הגעה משוער לפי המיקום והעומס.</li>
+             <li data-ru="<b>Выезд:</b> сообщаем ориентировочное время приезда по месту и загруженности.">יציאה לדרך, ומוסרים זמן הגעה משוער לפי המיקום והעומס.</li>
                     <li data-ru="<b>На месте:</b> сначала останавливаем ущерб и обеспечиваем безопасность, затем выполняем ремонт.">במקום: קודם עוצרים את הנזק ומבטיחים בטיחות, ואז מבצעים את התיקון.</li>
                     <li data-ru="<b>В конце:</b> проверяем результат вместе с вами и определяем итоговую цену.">בסיום בודקים יחד איתכם את התוצאה, ואז נקבע המחיר הסופי.</li>
                 </ol>
@@ -621,7 +626,6 @@
                 <div class="admin-head">👑 <span data-ru="Панель администратора">פאנל ניהול</span></div>
                 <div class="admin-tabs">
                     <button type="button" class="on" data-pane="add" data-ru="➕ Добавить работу">➕ הוספת עבודה</button>
-                    <button type="button" id="adminTabStats" data-pane="stats" data-ru="📊 Статистика">📊 סטטיסטיקה</button>
                     <button type="button" data-pane="users" data-ru="👥 Зарегистрированные">👥 נרשמים</button>
                     <button type="button" data-pane="backup" data-ru="💾 Резервная копия">💾 גיבוי</button>
                 </div>
@@ -659,10 +663,6 @@
                         </div>
                         <button type="submit" class="btn" id="gallerySubmitBtn" style="width: 100%; border: none; cursor: pointer; font-size: 16px;">פרסם עבודה בגלריה (לפני ואחרי) 📸</button>
                     </form>
-                </div>
-                <div class="admin-pane" data-p="stats">
-                    <button type="button" class="btn" id="statsBtn" data-ru="📊 Обновить статистику">📊 סטטיסטיקת כניסות</button>
-                    <div class="stats-panel" id="statsPanel"></div>
                 </div>
                 <div class="admin-pane" data-p="users">
                     <button type="button" class="btn" id="usersBtn" style="background:#17803d" data-ru="👥 Обновить список">👥 רשימת נרשמים</button>
@@ -850,7 +850,7 @@
     const submitBtn = $('submitBtn'), galleryForm = $('galleryForm'), galleryList = $('galleryList'), filterGalleryCategory = $('filterGalleryCategory');
     const gallerySubmitBtn = $('gallerySubmitBtn'), toggleGalleryUploadBtn = $('toggleGalleryUploadBtn'), galleryUploadBox = $('galleryUploadBox');
     const emergencyTypeEl = $('emergencyType'), emergencyCityEl = $('emergencyCity'), emergencyWaBtn = $('emergencyWaBtn');
-    const statsBtn = $('statsBtn'), backupBtn = $('backupBtn'), statsPanel = $('statsPanel');
+    const backupBtn = $('backupBtn');
     const authBtn = $('authBtn'), authMenu = $('authMenu'), regModal = $('regModal'), regForm = $('regForm');
     const regName = $('regName'), regEmail = $('regEmail'), regPhone = $('regPhone'), regAddress = $('regAddress');
     const regSubmit = $('regSubmit'), regSkip = $('regSkip'), toastEl = $('toast');
@@ -917,23 +917,31 @@
         try { localStorage.setItem('mrView', currentView); } catch (e) {}
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-    function openAdminStatsFromTop() {
+    async function toggleTopAdminStats() {
         if (!isAdmin()) return;
-        authMenu.classList.remove('open');
-        setView('gallery');
-        galleryUploadBox.classList.add('open');
-        if ($('adminTabStats')) $('adminTabStats').click();
+        const box = $('topStatsBox');
+        if (!box) return;
+        if (box.classList.contains('open')) { box.classList.remove('open'); return; }
+        try {
+            const snap = await database.ref('stats').once('value'), v = snap.val() || {}, daily = v.daily || {}, today = ymd(new Date());
+            let week = 0; for (let i = 0; i < 7; i++) { const d = new Date(); d.setDate(d.getDate() - i); week += daily[ymd(d)] || 0; }
+            lastStats = { total: v.totalVisits || 0, unique: v.uniqueVisitors || 0, today: daily[today] || 0, week };
+            renderTopStats(lastStats); box.classList.add('open');
+        } catch (e) { alert(M[lang].statsErr); }
     }
-    function escapeHTML(str) {
-        return String(str ?? '').replace(/[&<>'"]/g, tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag]));
+    function renderTopStats(s) {
+        const box = $('topStatsBox'), m = M[lang];
+        if (!box) return;
+        box.innerHTML = `<div><b>📊 ${m.statsTitle}</b></div><div>${m.statTotal}: <b>${s.total}</b></div><div>${m.statUnique}: <b>${s.unique}</b></div><div>${m.statToday}: <b>${s.today}</b></div><div>${m.statWeek}: <b>${s.week}</b></div>`;
     }
+    function escapeHTML(str) { return String(str ?? '').replace(/[&<>'"]/g, tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag])); }
     function isSafeUrl(u) { return typeof u === 'string' && /^https:\/\//i.test(u); }
     function openLightbox(url) { $('lightboxImg').src = url; $('lightbox').classList.add('open'); }
     function closeLightbox() { $('lightbox').classList.remove('open'); $('lightboxImg').src = ''; }
     $('lightbox').addEventListener('click', closeLightbox);
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
     toggleGalleryUploadBtn.addEventListener('click', () => { if (isAdmin()) galleryUploadBox.classList.toggle('open'); });
-function makeImg(url, backupUrl, alt) {
+    function makeImg(url, backupUrl, alt) {
         const img = document.createElement('img');
         img.className = 'review-image'; img.loading = 'lazy'; img.decoding = 'async'; img.alt = alt || ''; img.src = url;
         let usedBackup = false;
@@ -978,7 +986,7 @@ function makeImg(url, backupUrl, alt) {
         if (!submitBtn.disabled) submitBtn.innerHTML = M[l].send;
         if (!gallerySubmitBtn.disabled) gallerySubmitBtn.innerHTML = M[l].galSend;
         updateEmergencyLink(); updateOpenNow(); renderAuthUI(); renderGallery(); renderReviews();
-        if (isAdmin() && statsPanel.classList.contains('open') && lastStats) renderStats(lastStats);
+        if (isAdmin() && $('topStatsBox') && $('topStatsBox').classList.contains('open') && lastStats) renderTopStats(lastStats);
     }
     function catLabel(cat) { if (lang !== 'ru') return cat; const opt = Array.from($('reviewCategory').options).find(o => o.value === cat); return opt && opt.dataset.ru ? opt.dataset.ru : cat; }
     function paintStars(val) { reviewRatingInput.value = val; ratingText.innerHTML = M[lang].rating(val); stars.forEach((s, i) => { s.querySelector('.fill').style.width = (Math.max(0, Math.min(1, val - i)) * 100) + '%'; }); }
@@ -995,7 +1003,7 @@ function makeImg(url, backupUrl, alt) {
         let bars = ''; for (let k = 5; k >= 1; k--) bars += `<div class="rs-row"><span class="lbl">${k}★</span><div class="rs-track"><i style="width:${Math.round((dist[k] / rated.length) * 100)}%"></i></div><span class="n">${dist[k]}</span></div>`;
         box.innerHTML = `<div class="rs-score"><div class="num">${avg.toFixed(1)}</div>${starsDisplay(avg)}<div class="cnt">${M[lang].reviewsWord(rated.length)}</div></div><div class="rs-bars">${bars}</div>`; box.classList.add('show');
     }
-   async function compressImage(file) {
+    async function compressImage(file) {
         try {
             if (!file.type.startsWith('image/') || file.type === 'image/gif') return file;
             const MAX = 1600, bmp = await createImageBitmap(file), scale = Math.min(1, MAX / Math.max(bmp.width, bmp.height));
@@ -1018,14 +1026,12 @@ function makeImg(url, backupUrl, alt) {
         let isNew = true; try { if (localStorage.getItem('mrVisitor')) isNew = false; else localStorage.setItem('mrVisitor', String(Date.now())); } catch (e) {}
         if (isNew) incr(database.ref('stats/uniqueVisitors')).catch(() => {});
     }
-    function renderStats(s) { const m = M[lang]; statsPanel.innerHTML = `<div><b>📊 ${m.statsTitle}</b></div><div>${m.statTotal}: <b>${s.total}</b></div><div>${m.statUnique}: <b>${s.unique}</b></div><div>${m.statToday}: <b>${s.today}</b></div><div>${m.statWeek}: <b>${s.week}</b></div>`; }
     function isAdmin() { return !!(currentUser && currentUser.email && currentUser.emailVerified && ADMIN_EMAILS.includes(String(currentUser.email).toLowerCase())); }
     function adminOk() { if (isAdmin()) return true; alert(M[lang].galBadPin); return false; }
-    function applyAdminUI() { const a = isAdmin(); toggleGalleryUploadBtn.style.display = a ? '' : 'none'; if (!a) { galleryUploadBox.classList.remove('open'); statsPanel.classList.remove('open'); statsPanel.innerHTML = ''; $('usersPanel').classList.remove('open'); $('usersPanel').innerHTML = ''; } statsBtn.style.display = a ? '' : 'none'; backupBtn.style.display = a ? '' : 'none'; $('usersBtn').style.display = a ? '' : 'none'; }
+    function applyAdminUI() { const a = isAdmin(); toggleGalleryUploadBtn.style.display = a ? '' : 'none'; if (!a) { galleryUploadBox.classList.remove('open'); $('usersPanel').classList.remove('open'); $('usersPanel').innerHTML = ''; } backupBtn.style.display = a ? '' : 'none'; $('usersBtn').style.display = a ? '' : 'none'; }
     async function deleteItem(node, key) { if (!adminOk() || !key || !confirm(M[lang].delConfirm)) return; try { await database.ref(node + '/' + key).remove(); } catch (e) { alert(M[lang].delErr); } }
     function addDeleteBtn(card, node, key) { if (!isAdmin() || !key) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'del-btn'; b.textContent = '🗑️ ' + M[lang].del; b.addEventListener('click', () => deleteItem(node, key)); card.appendChild(b); }
     function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
-    statsBtn.addEventListener('click', async () => { if (!adminOk()) return; try { const snap = await database.ref('stats').once('value'), v = snap.val() || {}, daily = v.daily || {}, today = ymd(new Date()); let week = 0; for (let i = 0; i < 7; i++) { const d = new Date(); d.setDate(d.getDate() - i); week += daily[ymd(d)] || 0; } lastStats = { total: v.totalVisits || 0, unique: v.uniqueVisitors || 0, today: daily[today] || 0, week }; statsPanel.classList.add('open'); renderStats(lastStats); } catch (e) { alert(M[lang].statsErr); } });
     $('usersBtn').addEventListener('click', async () => { if (!adminOk()) return; const panel = $('usersPanel'); try { const snap = await database.ref('users').once('value'), v = snap.val() || {}; const list = Object.keys(v).map(k => v[k]).filter(Boolean).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0)); let html = `<div><b>👥 ${M[lang].usersTitle} (${list.length})</b></div>`; if (!list.length) html += `<div>${M[lang].usersEmpty}</div>`; list.forEach(u => { const ph = String(u.phone || ''), d = new Date(u.createdAt || 0).toLocaleDateString(lang === 'ru' ? 'ru-RU' : 'he-IL'); html += `<div class="u-row"><b>${escapeHTML(u.name || '-')}</b><br>📞 ${escapeHTML(ph)}<br>✉️ ${escapeHTML(u.email || '')}<br>📍 ${escapeHTML(u.address || '')}<br>🗓️ ${escapeHTML(d)}</div>`; }); panel.innerHTML = html; panel.classList.add('open'); } catch (e) { alert(M[lang].usersErr); } });
     backupBtn.addEventListener('click', async () => { if (!adminOk()) return; try { const [r, g, s, u] = await Promise.all([database.ref('reviews').once('value'), database.ref('gallery').once('value'), database.ref('stats').once('value'), database.ref('users').once('value').catch(() => null)]); const backup = { createdAt: new Date().toISOString(), reviews: r.val() || {}, gallery: g.val() || {}, stats: s.val() || {} }; if (u) backup.users = u.val() || {}; const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'mr-backup-' + ymd(new Date()) + '.json'; document.body.appendChild(a); a.click(); a.remove(); alert(M[lang].backupDone); } catch (e) { alert(M[lang].backupErr); } });
  function renderGallery() { galleryList.innerHTML = ''; const sel = filterGalleryCategory.value, list = sel === 'all' ? allGallery : allGallery.filter(item => item && item.category === sel); if (!list.length) { galleryList.innerHTML = `<p style="color:#777;text-align:center;">${M[lang].galEmpty}</p>`; return; } const frag = document.createDocumentFragment(); list.slice(0, galleryShown).forEach(item => { const card = document.createElement('div'); card.className = 'review-card'; card.innerHTML = `<div class="review-header"><span>🛠️ ${escapeHTML(item.title)} (${escapeHTML(catLabel(item.category))})</span><span>📅 ${escapeHTML(item.date || '')}</span></div><div class="before-after-columns"><div class="ba-col"><span class="ba-badge before">${M[lang].before}</span><div data-slot="before"></div></div><div class="ba-col"><span class="ba-badge after">${M[lang].after}</span><div data-slot="after"></div></div></div>`; card.querySelector('[data-slot="before"]').appendChild(buildImgGrid(item.beforeUrls, item.beforeBackup, M[lang].before)); card.querySelector('[data-slot="after"]').appendChild(buildImgGrid(item.afterUrls, item.afterBackup, M[lang].after)); addDeleteBtn(card, 'gallery', item._k); frag.appendChild(card); }); galleryList.appendChild(frag); if (list.length > galleryShown) { const more = document.createElement('button'); more.type = 'button'; more.className = 'more-btn'; more.textContent = M[lang].more; more.addEventListener('click', () => { galleryShown += 6; renderGallery(); }); galleryList.appendChild(more); } }
@@ -1038,7 +1044,7 @@ function makeImg(url, backupUrl, alt) {
     function toast(html, ms) { toastEl.innerHTML = html; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), ms || 4000); }
     function displayName() { const raw = (currentProfile && currentProfile.name) || (currentUser && (currentUser.displayName || (currentUser.email || '').split('@')[0])) || ''; return String(raw).trim().split(/\s+/)[0] || ''; }
     function providerLabel(u) { const id = u && u.providerData && u.providerData[0] && u.providerData[0].providerId; return id === 'google.com' ? 'Google' : (id || ''); }
-    function renderAuthUI() { const m = M[lang]; if (currentUser) { const nm = displayName() || m.login; authBtn.innerHTML = `<span class="mini-avatar">${escapeHTML((Array.from(nm)[0] || '?').toUpperCase())}</span><span class="nm">${escapeHTML(nm)}</span>`; authMenu.innerHTML = `${isAdmin() ? `<div class="admin-badge">${m.adminBadge}</div>` : ''}<h4>${escapeHTML(m.hello(nm))}</h4><p>${escapeHTML(currentUser.email || '')}</p>${isAdmin() ? `<button type="button" class="lnk" id="menuStats">📊 ${m.openStatsMenu}</button>` : ''}<button type="button" class="lnk" id="menuEdit">✏️ ${m.editDetails}</button><button type="button" class="lnk out" id="menuOut">🚪 ${m.logout}</button>`; if ($('menuStats')) $('menuStats').addEventListener('click', openAdminStatsFromTop); $('menuEdit').addEventListener('click', () => { authMenu.classList.remove('open'); openRegModal(true); }); $('menuOut').addEventListener('click', doSignOut); } else { authBtn.innerHTML = `<span class="mini-avatar">👤</span><span class="nm">${m.login}</span>`; authMenu.innerHTML = `<h4>${m.menuTitle}</h4><p>${m.menuSub}</p>${IN_APP ? `<div class="warn">${m.inApp}</div>` : ''}<button type="button" class="sso" id="ssoGoogle">🟢 ${m.withGoogle}</button>`; $('ssoGoogle').addEventListener('click', signIn); } $('regTitle').textContent = regIsEdit ? m.regTitleEdit : m.regTitleNew; $('regSub').textContent = regIsEdit ? m.regSubEdit : m.regSubNew; if (!regSubmit.disabled) regSubmit.innerHTML = regIsEdit ? m.regSaveEdit : m.regSave; }
+    function renderAuthUI() { const m = M[lang]; if (currentUser) { const nm = displayName() || m.login; authBtn.innerHTML = `<span class="mini-avatar">${escapeHTML((Array.from(nm)[0] || '?').toUpperCase())}</span><span class="nm">${escapeHTML(nm)}</span>`; authMenu.innerHTML = `${isAdmin() ? `<div class="admin-badge">${m.adminBadge}</div>` : ''}<h4>${escapeHTML(m.hello(nm))}</h4><p>${escapeHTML(currentUser.email || '')}</p>${isAdmin() ? `<button type="button" class="lnk" id="menuStats">📊 ${m.openStatsMenu}</button><div class="top-stats-box" id="topStatsBox"></div>` : ''}<button type="button" class="lnk" id="menuEdit">✏️ ${m.editDetails}</button><button type="button" class="lnk out" id="menuOut">🚪 ${m.logout}</button>`; if ($('menuStats')) $('menuStats').addEventListener('click', toggleTopAdminStats); $('menuEdit').addEventListener('click', () => { authMenu.classList.remove('open'); openRegModal(true); }); $('menuOut').addEventListener('click', doSignOut); } else { authBtn.innerHTML = `<span class="mini-avatar">👤</span><span class="nm">${m.login}</span>`; authMenu.innerHTML = `<h4>${m.menuTitle}</h4><p>${m.menuSub}</p>${IN_APP ? `<div class="warn">${m.inApp}</div>` : ''}<button type="button" class="sso" id="ssoGoogle">🟢 ${m.withGoogle}</button>`; $('ssoGoogle').addEventListener('click', signIn); } $('regTitle').textContent = regIsEdit ? m.regTitleEdit : m.regTitleNew; $('regSub').textContent = regIsEdit ? m.regSubEdit : m.regSubNew; if (!regSubmit.disabled) regSubmit.innerHTML = regIsEdit ? m.regSaveEdit : m.regSave; }
     authBtn.addEventListener('click', (e) => { e.stopPropagation(); authMenu.classList.toggle('open'); }); authMenu.addEventListener('click', e => e.stopPropagation()); document.addEventListener('click', () => authMenu.classList.remove('open'));
     async function signIn() { authMenu.classList.remove('open'); if (!auth) return alert(M[lang].authUnavailable); const provider = new firebase.auth.GoogleAuthProvider(); try { await auth.signInWithPopup(provider); } catch (err) { if (err && (err.code === 'auth/popup-closed-by-user' || err.code === 'auth/cancelled-popup-request')) return; if (err && (err.code === 'auth/popup-blocked' || err.code === 'auth/operation-not-supported-in-this-environment')) return auth.signInWithRedirect(provider); alert(M[lang].authErr); } }
     async function doSignOut() { authMenu.classList.remove('open'); try { await auth.signOut(); toast(M[lang].toastBye, 2500); } catch (e) {} }
@@ -1051,7 +1057,7 @@ function makeImg(url, backupUrl, alt) {
     function notifyOwner(profile) { const msg = `🆕 לקוח נרשם באתר M.R. הכל לבית\nשם: ${profile.name || '-'}\nטלפון: ${profile.phone}\nמייל: ${profile.email}\nכתובת: ${profile.address}`; window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank'); }
     regForm.addEventListener('submit', async (e) => { e.preventDefault(); const m = M[lang]; if (!currentUser || !usersRef) return; const name = regName.value.trim() || currentUser.displayName || '', email = regEmail.value.trim(), phone = normalizePhone(regPhone.value), address = regAddress.value.trim(); if (!/^\S+@\S+\.\S+$/.test(email)) return alert(m.emailBad); if (!phone) return alert(m.phoneBad); if (address.length < 3) return alert(m.addrBad); const isNew = !currentProfile; regSubmit.disabled = true; regSubmit.innerHTML = m.regSaving; try { const now = Date.now(), profile = { name, email, phone, address, provider: providerLabel(currentUser), createdAt: (currentProfile && currentProfile.createdAt) || now, updatedAt: now, lastLogin: now }; await usersRef.child(currentUser.uid).set(profile); currentProfile = profile; closeRegModal(); if (isNew) { incr(database.ref('stats/registrations')).catch(() => {}); toast(m.toastRegistered, 5000); notifyOwner(profile); } else toast(m.toastSaved, 2500); prefillReviewName(); } catch (err) { alert(m.regErr); } finally { regSubmit.disabled = false; renderAuthUI(); } });
     function attachFirebaseListeners() { if (galleryRef) galleryRef.limitToLast(60).on('value', (snap) => { const d = snap.val(); allGallery = []; if (d) Object.keys(d).forEach(k => { if (d[k]) allGallery.unshift(Object.assign({}, d[k], { _k: k })); }); renderGallery(); }); if (reviewsRef) reviewsRef.limitToLast(100).on('value', (snap) => { const d = snap.val(); allReviews = []; if (d) Object.keys(d).forEach(k => { if (d[k]) allReviews.unshift(Object.assign({}, d[k], { _k: k })); }); renderReviews(); }); if (auth) auth.onAuthStateChanged(async (user) => { currentUser = user || null; currentProfile = null; if (!user) { closeRegModal(); renderAuthUI(); applyAdminUI(); renderGallery(); renderReviews(); return; } try { const snap = await usersRef.child(user.uid).once('value'); currentProfile = snap.val() || null; } catch (e) {} renderAuthUI(); applyAdminUI(); renderGallery(); renderReviews(); if (currentProfile) usersRef.child(user.uid + '/lastLogin').set(Date.now()).catch(() => {}); else { let sk = false; try { sk = !!sessionStorage.getItem('mrRegSkip'); } catch (e) {} if (!sk) openRegModal(false); } prefillReviewName(); }); }
-    document.querySelectorAll('.admin-tabs button').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('.admin-tabs button').forEach(x => x.classList.toggle('on', x === b)); document.querySelectorAll('.admin-pane').forEach(p => p.classList.toggle('on', p.dataset.p === b.dataset.pane)); const panel = { stats: 'statsPanel', users: 'usersPanel' }[b.dataset.pane]; if (panel && !$(panel).innerHTML) $(b.dataset.pane === 'stats' ? 'statsBtn' : 'usersBtn').click(); }));
+    document.querySelectorAll('.admin-tabs button').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('.admin-tabs button').forEach(x => x.classList.toggle('on', x === b)); document.querySelectorAll('.admin-pane').forEach(p => p.classList.toggle('on', p.dataset.p === b.dataset.pane)); const panel = { users: 'usersPanel' }[b.dataset.pane]; if (panel && !$(panel).innerHTML) $('usersBtn').click(); }));
     let savedLang = 'he', savedView = 'home'; try { const sl = localStorage.getItem('lang'); if (sl === 'he' || sl === 'ru') savedLang = sl; const sv = localStorage.getItem('mrView'); if (sv === 'home' || sv === 'emergency' || sv === 'gallery' || sv === 'reviews') savedView = sv; } catch (e) {}
     paintStars(5); setLang(savedLang); setView(savedView); applyAdminUI();
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initFirebaseApp, { once: true }); else initFirebaseApp();
@@ -1059,5 +1065,3 @@ function makeImg(url, backupUrl, alt) {
 </script>
 </body>
 </html>   
-                    
-    
